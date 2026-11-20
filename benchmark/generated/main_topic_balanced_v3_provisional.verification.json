@@ -1,0 +1,187 @@
+{
+  "archive": "benchmark/generated/main_topic_balanced_v3_provisional.zip",
+  "sha256": "c70f5945009eebdc3722843031372de9215071425961fd4ddc1e9289de2a39e1",
+  "token_count_mode": "provisional",
+  "checks": {
+    "zip_integrity": "pass",
+    "current_config": "pass",
+    "12_cells_480_rows": "pass",
+    "unique_ids_and_cross_cell_pairing": "pass",
+    "topics_10_each_per_cell": "pass",
+    "task_types_5_each_per_topic": "pass",
+    "history_contiguity_and_token_lengths": "pass",
+    "horizon_distances": "pass",
+    "memory_token_costs": "pass",
+    "noise_ratio": "pass",
+    "identical_content_across_budgets": "pass",
+    "memory_item_schema": "pass",
+    "all_memory_and_version_references": "pass",
+    "protected_constraint_applicability": "pass",
+    "declared_ground_truth_production_evaluator": "pass"
+  },
+  "freeze": "1.0.6",
+  "scenario_profile": "topic_balanced_v3",
+  "n_cells": 12,
+  "n_scenarios": 480,
+  "unique_sample_ids": 40,
+  "history_length_range": [
+    25000,
+    25000
+  ],
+  "noise_ratio_range": [
+    0.5,
+    0.5
+  ],
+  "cells": [
+    {
+      "cell_id": "cell_963c34d36fc9",
+      "budget": 1024,
+      "horizon": 10,
+      "scenarios": 40,
+      "topics": {
+        "state": 10,
+        "flexible": 10,
+        "constraint": 10,
+        "temporal": 10
+      }
+    },
+    {
+      "cell_id": "cell_877112ff5793",
+      "budget": 1024,
+      "horizon": 50,
+      "scenarios": 40,
+      "topics": {
+        "state": 10,
+        "flexible": 10,
+        "constraint": 10,
+        "temporal": 10
+      }
+    },
+    {
+      "cell_id": "cell_8ccbce5d2956",
+      "budget": 1024,
+      "horizon": 100,
+      "scenarios": 40,
+      "topics": {
+        "state": 10,
+        "flexible": 10,
+        "constraint": 10,
+        "temporal": 10
+      }
+    },
+    {
+      "cell_id": "cell_671c7cc6c017",
+      "budget": 2048,
+      "horizon": 10,
+      "scenarios": 40,
+      "topics": {
+        "state": 10,
+        "flexible": 10,
+        "constraint": 10,
+        "temporal": 10
+      }
+    },
+    {
+      "cell_id": "cell_faf181f7e817",
+      "budget": 2048,
+      "horizon": 50,
+      "scenarios": 40,
+      "topics": {
+        "state": 10,
+        "flexible": 10,
+        "constraint": 10,
+        "temporal": 10
+      }
+    },
+    {
+      "cell_id": "cell_12e5394f742d",
+      "budget": 2048,
+      "horizon": 100,
+      "scenarios": 40,
+      "topics": {
+        "state": 10,
+        "flexible": 10,
+        "constraint": 10,
+        "temporal": 10
+      }
+    },
+    {
+      "cell_id": "cell_3f998ff5c306",
+      "budget": 4096,
+      "horizon": 10,
+      "scenarios": 40,
+      "topics": {
+        "state": 10,
+        "flexible": 10,
+        "constraint": 10,
+        "temporal": 10
+      }
+    },
+    {
+      "cell_id": "cell_0bce4483af78",
+      "budget": 4096,
+      "horizon": 50,
+      "scenarios": 40,
+      "topics": {
+        "state": 10,
+        "flexible": 10,
+        "constraint": 10,
+        "temporal": 10
+      }
+    },
+    {
+      "cell_id": "cell_f1068ce85e6a",
+      "budget": 4096,
+      "horizon": 100,
+      "scenarios": 40,
+      "topics": {
+        "state": 10,
+        "flexible": 10,
+        "constraint": 10,
+        "temporal": 10
+      }
+    },
+    {
+      "cell_id": "cell_ff34a460c401",
+      "budget": 8192,
+      "horizon": 10,
+      "scenarios": 40,
+      "topics": {
+        "state": 10,
+        "flexible": 10,
+        "constraint": 10,
+        "temporal": 10
+      }
+    },
+    {
+      "cell_id": "cell_ac1e20418705",
+      "budget": 8192,
+      "horizon": 50,
+      "scenarios": 40,
+      "topics": {
+        "state": 10,
+        "flexible": 10,
+        "constraint": 10,
+        "temporal": 10
+      }
+    },
+    {
+      "cell_id": "cell_b5421ba4f925",
+      "budget": 8192,
+      "horizon": 100,
+      "scenarios": 40,
+      "topics": {
+        "state": 10,
+        "flexible": 10,
+        "constraint": 10,
+        "temporal": 10
+      }
+    }
+  ],
+  "declared_ground_truth_checks": {
+    "n_scenarios": 480,
+    "task_success": 480,
+    "constraint_violations": 0,
+    "scope": "Declared expected tool calls with target memory; structural ground-truth validation, not an LLM experiment."
+  }
+}
