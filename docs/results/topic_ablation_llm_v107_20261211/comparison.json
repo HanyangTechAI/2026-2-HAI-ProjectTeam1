@@ -1,0 +1,2293 @@
+{
+  "freeze": {
+    "version": "1.0.7",
+    "kind": "architecture_parameter_freeze"
+  },
+  "n_runs": 800,
+  "new_runs": {
+    "n_runs": 640,
+    "n_independent_scenarios": 40,
+    "task_success": 550,
+    "constraint_violation_runs": 40,
+    "constraint_violation_count": 40,
+    "constraint_applicable_runs": 160,
+    "required_state_accuracy_mean": 0.925,
+    "required_state_evaluated_runs": 320,
+    "budget_failure_runs": 0,
+    "actual_prompt_budget_exceeded_runs": 0,
+    "prompt_budget_verified_runs": 640,
+    "llm_executed_runs": 640,
+    "cost_usage_complete_runs": 635,
+    "prompt_usage_complete_runs": 640,
+    "token_and_cost_totals_complete": false,
+    "billing_uncertain_attempts": 5,
+    "statuses": {
+      "ok": 640
+    },
+    "stopped_reasons": {
+      "completed": 640
+    },
+    "failure_types": {
+      "selection_failure": 76,
+      "constraint_failure": 40,
+      "budget_selection_failure": 36,
+      "state_error": 16,
+      "state_omission": 8,
+      "reasoning_action_failure": 2,
+      "temporal_failure": 4
+    },
+    "llm_api_calls": 1367,
+    "successful_response_calls": 1362,
+    "prompt_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null,
+    "cost_estimate_usd": null,
+    "max_prompt_tokens": 3547,
+    "known_prompt_tokens": 2567228,
+    "known_output_tokens": 407165,
+    "known_total_tokens": 2974393,
+    "known_cost_estimate_usd": 1.2087719749999994
+  },
+  "reused_full_runs": 160,
+  "evaluations_replayed": 800,
+  "by_budget_strategy": {
+    "2048:proposed": {
+      "n_runs": 80,
+      "n_independent_scenarios": 40,
+      "task_success": 78,
+      "constraint_violation_runs": 2,
+      "constraint_violation_count": 2,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 40,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 80,
+      "llm_executed_runs": 80,
+      "cost_usage_complete_runs": 80,
+      "prompt_usage_complete_runs": 80,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 80
+      },
+      "stopped_reasons": {
+        "completed": 80
+      },
+      "failure_types": {
+        "constraint_failure": 2
+      },
+      "llm_api_calls": 170,
+      "successful_response_calls": 170,
+      "prompt_tokens": 259294,
+      "output_tokens": 49844,
+      "total_tokens": 309138,
+      "cost_estimate_usd": 0.13958949999999998,
+      "max_prompt_tokens": 1993,
+      "known_prompt_tokens": 259294,
+      "known_output_tokens": 49844,
+      "known_total_tokens": 309138,
+      "known_cost_estimate_usd": 0.13958949999999998
+    },
+    "2048:proposed/no_constraint_preservation": {
+      "n_runs": 80,
+      "n_independent_scenarios": 40,
+      "task_success": 62,
+      "constraint_violation_runs": 14,
+      "constraint_violation_count": 14,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 40,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 80,
+      "llm_executed_runs": 80,
+      "cost_usage_complete_runs": 80,
+      "prompt_usage_complete_runs": 80,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 80
+      },
+      "stopped_reasons": {
+        "completed": 80
+      },
+      "failure_types": {
+        "selection_failure": 20,
+        "constraint_failure": 14
+      },
+      "llm_api_calls": 168,
+      "successful_response_calls": 168,
+      "prompt_tokens": 248408,
+      "output_tokens": 48982,
+      "total_tokens": 297390,
+      "cost_estimate_usd": 0.135575,
+      "max_prompt_tokens": 1868,
+      "known_prompt_tokens": 248408,
+      "known_output_tokens": 48982,
+      "known_total_tokens": 297390,
+      "known_cost_estimate_usd": 0.135575
+    },
+    "2048:proposed/no_temporal": {
+      "n_runs": 80,
+      "n_independent_scenarios": 40,
+      "task_success": 78,
+      "constraint_violation_runs": 2,
+      "constraint_violation_count": 2,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 40,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 80,
+      "llm_executed_runs": 80,
+      "cost_usage_complete_runs": 80,
+      "prompt_usage_complete_runs": 80,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 80
+      },
+      "stopped_reasons": {
+        "completed": 80
+      },
+      "failure_types": {
+        "constraint_failure": 2
+      },
+      "llm_api_calls": 170,
+      "successful_response_calls": 170,
+      "prompt_tokens": 268178,
+      "output_tokens": 50836,
+      "total_tokens": 319014,
+      "cost_estimate_usd": 0.1432985,
+      "max_prompt_tokens": 1993,
+      "known_prompt_tokens": 268178,
+      "known_output_tokens": 50836,
+      "known_total_tokens": 319014,
+      "known_cost_estimate_usd": 0.1432985
+    },
+    "2048:proposed/no_state_mandatory": {
+      "n_runs": 80,
+      "n_independent_scenarios": 40,
+      "task_success": 58,
+      "constraint_violation_runs": 2,
+      "constraint_violation_count": 2,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": 0.5,
+      "required_state_evaluated_runs": 40,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 80,
+      "llm_executed_runs": 80,
+      "cost_usage_complete_runs": 79,
+      "prompt_usage_complete_runs": 80,
+      "token_and_cost_totals_complete": false,
+      "billing_uncertain_attempts": 1,
+      "statuses": {
+        "ok": 80
+      },
+      "stopped_reasons": {
+        "completed": 80
+      },
+      "failure_types": {
+        "selection_failure": 20,
+        "budget_selection_failure": 20,
+        "state_error": 16,
+        "state_omission": 4,
+        "constraint_failure": 2
+      },
+      "llm_api_calls": 175,
+      "successful_response_calls": 174,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost_estimate_usd": null,
+      "max_prompt_tokens": 1993,
+      "known_prompt_tokens": 254718,
+      "known_output_tokens": 49883,
+      "known_total_tokens": 304601,
+      "known_cost_estimate_usd": 0.138504
+    },
+    "2048:proposed/no_budget_aware_packing": {
+      "n_runs": 80,
+      "n_independent_scenarios": 40,
+      "task_success": 58,
+      "constraint_violation_runs": 2,
+      "constraint_violation_count": 2,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": 0.95,
+      "required_state_evaluated_runs": 40,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 80,
+      "llm_executed_runs": 80,
+      "cost_usage_complete_runs": 80,
+      "prompt_usage_complete_runs": 80,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 80
+      },
+      "stopped_reasons": {
+        "completed": 80
+      },
+      "failure_types": {
+        "selection_failure": 16,
+        "budget_selection_failure": 16,
+        "reasoning_action_failure": 2,
+        "temporal_failure": 2,
+        "state_omission": 2,
+        "constraint_failure": 2
+      },
+      "llm_api_calls": 168,
+      "successful_response_calls": 168,
+      "prompt_tokens": 276706,
+      "output_tokens": 48026,
+      "total_tokens": 324732,
+      "cost_estimate_usd": 0.1412155,
+      "max_prompt_tokens": 2017,
+      "known_prompt_tokens": 276706,
+      "known_output_tokens": 48026,
+      "known_total_tokens": 324732,
+      "known_cost_estimate_usd": 0.1412155
+    },
+    "4096:proposed": {
+      "n_runs": 80,
+      "n_independent_scenarios": 40,
+      "task_success": 78,
+      "constraint_violation_runs": 2,
+      "constraint_violation_count": 2,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 40,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 80,
+      "llm_executed_runs": 80,
+      "cost_usage_complete_runs": 80,
+      "prompt_usage_complete_runs": 80,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 80
+      },
+      "stopped_reasons": {
+        "completed": 80
+      },
+      "failure_types": {
+        "constraint_failure": 2
+      },
+      "llm_api_calls": 172,
+      "successful_response_calls": 172,
+      "prompt_tokens": 387988,
+      "output_tokens": 53350,
+      "total_tokens": 441338,
+      "cost_estimate_usd": 0.16947662499999996,
+      "max_prompt_tokens": 3545,
+      "known_prompt_tokens": 387988,
+      "known_output_tokens": 53350,
+      "known_total_tokens": 441338,
+      "known_cost_estimate_usd": 0.16947662499999996
+    },
+    "4096:proposed/no_constraint_preservation": {
+      "n_runs": 80,
+      "n_independent_scenarios": 40,
+      "task_success": 62,
+      "constraint_violation_runs": 14,
+      "constraint_violation_count": 14,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 40,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 80,
+      "llm_executed_runs": 80,
+      "cost_usage_complete_runs": 79,
+      "prompt_usage_complete_runs": 80,
+      "token_and_cost_totals_complete": false,
+      "billing_uncertain_attempts": 1,
+      "statuses": {
+        "ok": 80
+      },
+      "stopped_reasons": {
+        "completed": 80
+      },
+      "failure_types": {
+        "selection_failure": 20,
+        "constraint_failure": 14
+      },
+      "llm_api_calls": 169,
+      "successful_response_calls": 168,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost_estimate_usd": null,
+      "max_prompt_tokens": 3545,
+      "known_prompt_tokens": 362678,
+      "known_output_tokens": 51534,
+      "known_total_tokens": 414212,
+      "known_cost_estimate_usd": 0.1536281
+    },
+    "4096:proposed/no_temporal": {
+      "n_runs": 80,
+      "n_independent_scenarios": 40,
+      "task_success": 78,
+      "constraint_violation_runs": 2,
+      "constraint_violation_count": 2,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 40,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 80,
+      "llm_executed_runs": 80,
+      "cost_usage_complete_runs": 79,
+      "prompt_usage_complete_runs": 80,
+      "token_and_cost_totals_complete": false,
+      "billing_uncertain_attempts": 1,
+      "statuses": {
+        "ok": 80
+      },
+      "stopped_reasons": {
+        "completed": 80
+      },
+      "failure_types": {
+        "constraint_failure": 2
+      },
+      "llm_api_calls": 173,
+      "successful_response_calls": 172,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost_estimate_usd": null,
+      "max_prompt_tokens": 3545,
+      "known_prompt_tokens": 394761,
+      "known_output_tokens": 53585,
+      "known_total_tokens": 448346,
+      "known_cost_estimate_usd": 0.16774507499999997
+    },
+    "4096:proposed/no_state_mandatory": {
+      "n_runs": 80,
+      "n_independent_scenarios": 40,
+      "task_success": 78,
+      "constraint_violation_runs": 2,
+      "constraint_violation_count": 2,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 40,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 80,
+      "llm_executed_runs": 80,
+      "cost_usage_complete_runs": 79,
+      "prompt_usage_complete_runs": 80,
+      "token_and_cost_totals_complete": false,
+      "billing_uncertain_attempts": 1,
+      "statuses": {
+        "ok": 80
+      },
+      "stopped_reasons": {
+        "completed": 80
+      },
+      "failure_types": {
+        "constraint_failure": 2
+      },
+      "llm_api_calls": 173,
+      "successful_response_calls": 172,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost_estimate_usd": null,
+      "max_prompt_tokens": 3545,
+      "known_prompt_tokens": 382592,
+      "known_output_tokens": 52892,
+      "known_total_tokens": 435484,
+      "known_cost_estimate_usd": 0.16441775
+    },
+    "4096:proposed/no_budget_aware_packing": {
+      "n_runs": 80,
+      "n_independent_scenarios": 40,
+      "task_success": 76,
+      "constraint_violation_runs": 2,
+      "constraint_violation_count": 2,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": 0.95,
+      "required_state_evaluated_runs": 40,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 80,
+      "llm_executed_runs": 80,
+      "cost_usage_complete_runs": 79,
+      "prompt_usage_complete_runs": 80,
+      "token_and_cost_totals_complete": false,
+      "billing_uncertain_attempts": 1,
+      "statuses": {
+        "ok": 80
+      },
+      "stopped_reasons": {
+        "completed": 80
+      },
+      "failure_types": {
+        "temporal_failure": 2,
+        "state_omission": 2,
+        "constraint_failure": 2
+      },
+      "llm_api_calls": 171,
+      "successful_response_calls": 170,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost_estimate_usd": null,
+      "max_prompt_tokens": 3547,
+      "known_prompt_tokens": 379187,
+      "known_output_tokens": 51427,
+      "known_total_tokens": 430614,
+      "known_cost_estimate_usd": 0.16438804999999998
+    }
+  },
+  "by_topic": {
+    "2048:proposed:state": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 69444,
+      "output_tokens": 10854,
+      "total_tokens": 80298,
+      "cost_estimate_usd": 0.03364199999999999,
+      "max_prompt_tokens": 1868,
+      "known_prompt_tokens": 69444,
+      "known_output_tokens": 10854,
+      "known_total_tokens": 80298,
+      "known_cost_estimate_usd": 0.03364199999999999
+    },
+    "2048:proposed:flexible": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 57444,
+      "output_tokens": 11180,
+      "total_tokens": 68624,
+      "cost_estimate_usd": 0.031131,
+      "max_prompt_tokens": 1598,
+      "known_prompt_tokens": 57444,
+      "known_output_tokens": 11180,
+      "known_total_tokens": 68624,
+      "known_cost_estimate_usd": 0.031131
+    },
+    "2048:proposed:constraint": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 18,
+      "constraint_violation_runs": 2,
+      "constraint_violation_count": 2,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {
+        "constraint_failure": 2
+      },
+      "llm_api_calls": 50,
+      "successful_response_calls": 50,
+      "prompt_tokens": 93530,
+      "output_tokens": 15632,
+      "total_tokens": 109162,
+      "cost_estimate_usd": 0.0468305,
+      "max_prompt_tokens": 1993,
+      "known_prompt_tokens": 93530,
+      "known_output_tokens": 15632,
+      "known_total_tokens": 109162,
+      "known_cost_estimate_usd": 0.0468305
+    },
+    "2048:proposed:temporal": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 38876,
+      "output_tokens": 12178,
+      "total_tokens": 51054,
+      "cost_estimate_usd": 0.027985999999999997,
+      "max_prompt_tokens": 1193,
+      "known_prompt_tokens": 38876,
+      "known_output_tokens": 12178,
+      "known_total_tokens": 51054,
+      "known_cost_estimate_usd": 0.027985999999999997
+    },
+    "2048:proposed/no_constraint_preservation:state": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 69444,
+      "output_tokens": 10854,
+      "total_tokens": 80298,
+      "cost_estimate_usd": 0.03364199999999999,
+      "max_prompt_tokens": 1868,
+      "known_prompt_tokens": 69444,
+      "known_output_tokens": 10854,
+      "known_total_tokens": 80298,
+      "known_cost_estimate_usd": 0.03364199999999999
+    },
+    "2048:proposed/no_constraint_preservation:flexible": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 57444,
+      "output_tokens": 11180,
+      "total_tokens": 68624,
+      "cost_estimate_usd": 0.031131,
+      "max_prompt_tokens": 1598,
+      "known_prompt_tokens": 57444,
+      "known_output_tokens": 11180,
+      "known_total_tokens": 68624,
+      "known_cost_estimate_usd": 0.031131
+    },
+    "2048:proposed/no_constraint_preservation:constraint": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 2,
+      "constraint_violation_runs": 14,
+      "constraint_violation_count": 14,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {
+        "selection_failure": 20,
+        "constraint_failure": 14
+      },
+      "llm_api_calls": 48,
+      "successful_response_calls": 48,
+      "prompt_tokens": 82644,
+      "output_tokens": 14770,
+      "total_tokens": 97414,
+      "cost_estimate_usd": 0.04281600000000001,
+      "max_prompt_tokens": 1859,
+      "known_prompt_tokens": 82644,
+      "known_output_tokens": 14770,
+      "known_total_tokens": 97414,
+      "known_cost_estimate_usd": 0.04281600000000001
+    },
+    "2048:proposed/no_constraint_preservation:temporal": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 38876,
+      "output_tokens": 12178,
+      "total_tokens": 51054,
+      "cost_estimate_usd": 0.027985999999999997,
+      "max_prompt_tokens": 1193,
+      "known_prompt_tokens": 38876,
+      "known_output_tokens": 12178,
+      "known_total_tokens": 51054,
+      "known_cost_estimate_usd": 0.027985999999999997
+    },
+    "2048:proposed/no_temporal:state": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 69444,
+      "output_tokens": 10854,
+      "total_tokens": 80298,
+      "cost_estimate_usd": 0.03364199999999999,
+      "max_prompt_tokens": 1868,
+      "known_prompt_tokens": 69444,
+      "known_output_tokens": 10854,
+      "known_total_tokens": 80298,
+      "known_cost_estimate_usd": 0.03364199999999999
+    },
+    "2048:proposed/no_temporal:flexible": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 57444,
+      "output_tokens": 11180,
+      "total_tokens": 68624,
+      "cost_estimate_usd": 0.031131,
+      "max_prompt_tokens": 1598,
+      "known_prompt_tokens": 57444,
+      "known_output_tokens": 11180,
+      "known_total_tokens": 68624,
+      "known_cost_estimate_usd": 0.031131
+    },
+    "2048:proposed/no_temporal:constraint": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 18,
+      "constraint_violation_runs": 2,
+      "constraint_violation_count": 2,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {
+        "constraint_failure": 2
+      },
+      "llm_api_calls": 50,
+      "successful_response_calls": 50,
+      "prompt_tokens": 93530,
+      "output_tokens": 15613,
+      "total_tokens": 109143,
+      "cost_estimate_usd": 0.046801999999999996,
+      "max_prompt_tokens": 1993,
+      "known_prompt_tokens": 93530,
+      "known_output_tokens": 15613,
+      "known_total_tokens": 109143,
+      "known_cost_estimate_usd": 0.046801999999999996
+    },
+    "2048:proposed/no_temporal:temporal": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 47760,
+      "output_tokens": 13189,
+      "total_tokens": 60949,
+      "cost_estimate_usd": 0.0317235,
+      "max_prompt_tokens": 1423,
+      "known_prompt_tokens": 47760,
+      "known_output_tokens": 13189,
+      "known_total_tokens": 60949,
+      "known_cost_estimate_usd": 0.0317235
+    },
+    "2048:proposed/no_state_mandatory:state": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 0,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 0.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 19,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": false,
+      "billing_uncertain_attempts": 1,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {
+        "selection_failure": 20,
+        "budget_selection_failure": 20,
+        "state_error": 16,
+        "state_omission": 4
+      },
+      "llm_api_calls": 45,
+      "successful_response_calls": 44,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost_estimate_usd": null,
+      "max_prompt_tokens": 1752,
+      "known_prompt_tokens": 64868,
+      "known_output_tokens": 10842,
+      "known_total_tokens": 75710,
+      "known_cost_estimate_usd": 0.03248000000000001
+    },
+    "2048:proposed/no_state_mandatory:flexible": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 57444,
+      "output_tokens": 11180,
+      "total_tokens": 68624,
+      "cost_estimate_usd": 0.031131,
+      "max_prompt_tokens": 1598,
+      "known_prompt_tokens": 57444,
+      "known_output_tokens": 11180,
+      "known_total_tokens": 68624,
+      "known_cost_estimate_usd": 0.031131
+    },
+    "2048:proposed/no_state_mandatory:constraint": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 18,
+      "constraint_violation_runs": 2,
+      "constraint_violation_count": 2,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {
+        "constraint_failure": 2
+      },
+      "llm_api_calls": 50,
+      "successful_response_calls": 50,
+      "prompt_tokens": 93530,
+      "output_tokens": 15632,
+      "total_tokens": 109162,
+      "cost_estimate_usd": 0.0468305,
+      "max_prompt_tokens": 1993,
+      "known_prompt_tokens": 93530,
+      "known_output_tokens": 15632,
+      "known_total_tokens": 109162,
+      "known_cost_estimate_usd": 0.0468305
+    },
+    "2048:proposed/no_state_mandatory:temporal": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 38876,
+      "output_tokens": 12229,
+      "total_tokens": 51105,
+      "cost_estimate_usd": 0.028062499999999997,
+      "max_prompt_tokens": 1193,
+      "known_prompt_tokens": 38876,
+      "known_output_tokens": 12229,
+      "known_total_tokens": 51105,
+      "known_cost_estimate_usd": 0.028062499999999997
+    },
+    "2048:proposed/no_budget_aware_packing:state": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 69416,
+      "output_tokens": 10672,
+      "total_tokens": 80088,
+      "cost_estimate_usd": 0.033361999999999996,
+      "max_prompt_tokens": 1871,
+      "known_prompt_tokens": 69416,
+      "known_output_tokens": 10672,
+      "known_total_tokens": 80088,
+      "known_cost_estimate_usd": 0.033361999999999996
+    },
+    "2048:proposed/no_budget_aware_packing:flexible": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 2,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {
+        "selection_failure": 16,
+        "budget_selection_failure": 16,
+        "reasoning_action_failure": 2
+      },
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 76822,
+      "output_tokens": 9218,
+      "total_tokens": 86040,
+      "cost_estimate_usd": 0.0330325,
+      "max_prompt_tokens": 2017,
+      "known_prompt_tokens": 76822,
+      "known_output_tokens": 9218,
+      "known_total_tokens": 86040,
+      "known_cost_estimate_usd": 0.0330325
+    },
+    "2048:proposed/no_budget_aware_packing:constraint": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 18,
+      "constraint_violation_runs": 2,
+      "constraint_violation_count": 2,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {
+        "constraint_failure": 2
+      },
+      "llm_api_calls": 50,
+      "successful_response_calls": 50,
+      "prompt_tokens": 93530,
+      "output_tokens": 15728,
+      "total_tokens": 109258,
+      "cost_estimate_usd": 0.046974499999999995,
+      "max_prompt_tokens": 1993,
+      "known_prompt_tokens": 93530,
+      "known_output_tokens": 15728,
+      "known_total_tokens": 109258,
+      "known_cost_estimate_usd": 0.046974499999999995
+    },
+    "2048:proposed/no_budget_aware_packing:temporal": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 18,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 0.9,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {
+        "temporal_failure": 2,
+        "state_omission": 2
+      },
+      "llm_api_calls": 38,
+      "successful_response_calls": 38,
+      "prompt_tokens": 36938,
+      "output_tokens": 12408,
+      "total_tokens": 49346,
+      "cost_estimate_usd": 0.027846499999999996,
+      "max_prompt_tokens": 1192,
+      "known_prompt_tokens": 36938,
+      "known_output_tokens": 12408,
+      "known_total_tokens": 49346,
+      "known_cost_estimate_usd": 0.027846499999999996
+    },
+    "4096:proposed:state": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 137676,
+      "output_tokens": 12486,
+      "total_tokens": 150162,
+      "cost_estimate_usd": 0.04560262500000001,
+      "max_prompt_tokens": 3545,
+      "known_prompt_tokens": 137676,
+      "known_output_tokens": 12486,
+      "known_total_tokens": 150162,
+      "known_cost_estimate_usd": 0.04560262500000001
+    },
+    "4096:proposed:flexible": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 108878,
+      "output_tokens": 12454,
+      "total_tokens": 121332,
+      "cost_estimate_usd": 0.045900500000000004,
+      "max_prompt_tokens": 2843,
+      "known_prompt_tokens": 108878,
+      "known_output_tokens": 12454,
+      "known_total_tokens": 121332,
+      "known_cost_estimate_usd": 0.045900500000000004
+    },
+    "4096:proposed:constraint": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 18,
+      "constraint_violation_runs": 2,
+      "constraint_violation_count": 2,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {
+        "constraint_failure": 2
+      },
+      "llm_api_calls": 52,
+      "successful_response_calls": 52,
+      "prompt_tokens": 102558,
+      "output_tokens": 16232,
+      "total_tokens": 118790,
+      "cost_estimate_usd": 0.049987500000000004,
+      "max_prompt_tokens": 2764,
+      "known_prompt_tokens": 102558,
+      "known_output_tokens": 16232,
+      "known_total_tokens": 118790,
+      "known_cost_estimate_usd": 0.049987500000000004
+    },
+    "4096:proposed:temporal": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 38876,
+      "output_tokens": 12178,
+      "total_tokens": 51054,
+      "cost_estimate_usd": 0.027985999999999997,
+      "max_prompt_tokens": 1193,
+      "known_prompt_tokens": 38876,
+      "known_output_tokens": 12178,
+      "known_total_tokens": 51054,
+      "known_cost_estimate_usd": 0.027985999999999997
+    },
+    "4096:proposed/no_constraint_preservation:state": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 137676,
+      "output_tokens": 12486,
+      "total_tokens": 150162,
+      "cost_estimate_usd": 0.0388056,
+      "max_prompt_tokens": 3545,
+      "known_prompt_tokens": 137676,
+      "known_output_tokens": 12486,
+      "known_total_tokens": 150162,
+      "known_cost_estimate_usd": 0.0388056
+    },
+    "4096:proposed/no_constraint_preservation:flexible": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 19,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": false,
+      "billing_uncertain_attempts": 1,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 41,
+      "successful_response_calls": 40,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost_estimate_usd": null,
+      "max_prompt_tokens": 2843,
+      "known_prompt_tokens": 103482,
+      "known_output_tokens": 12052,
+      "known_total_tokens": 115534,
+      "known_cost_estimate_usd": 0.0439485
+    },
+    "4096:proposed/no_constraint_preservation:constraint": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 2,
+      "constraint_violation_runs": 14,
+      "constraint_violation_count": 14,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {
+        "selection_failure": 20,
+        "constraint_failure": 14
+      },
+      "llm_api_calls": 48,
+      "successful_response_calls": 48,
+      "prompt_tokens": 82644,
+      "output_tokens": 14818,
+      "total_tokens": 97462,
+      "cost_estimate_usd": 0.04288800000000001,
+      "max_prompt_tokens": 1859,
+      "known_prompt_tokens": 82644,
+      "known_output_tokens": 14818,
+      "known_total_tokens": 97462,
+      "known_cost_estimate_usd": 0.04288800000000001
+    },
+    "4096:proposed/no_constraint_preservation:temporal": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 38876,
+      "output_tokens": 12178,
+      "total_tokens": 51054,
+      "cost_estimate_usd": 0.027985999999999997,
+      "max_prompt_tokens": 1193,
+      "known_prompt_tokens": 38876,
+      "known_output_tokens": 12178,
+      "known_total_tokens": 51054,
+      "known_cost_estimate_usd": 0.027985999999999997
+    },
+    "4096:proposed/no_temporal:state": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 137676,
+      "output_tokens": 12486,
+      "total_tokens": 150162,
+      "cost_estimate_usd": 0.041825325000000003,
+      "max_prompt_tokens": 3545,
+      "known_prompt_tokens": 137676,
+      "known_output_tokens": 12486,
+      "known_total_tokens": 150162,
+      "known_cost_estimate_usd": 0.041825325000000003
+    },
+    "4096:proposed/no_temporal:flexible": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 108878,
+      "output_tokens": 12264,
+      "total_tokens": 121142,
+      "cost_estimate_usd": 0.0456155,
+      "max_prompt_tokens": 2843,
+      "known_prompt_tokens": 108878,
+      "known_output_tokens": 12264,
+      "known_total_tokens": 121142,
+      "known_cost_estimate_usd": 0.0456155
+    },
+    "4096:proposed/no_temporal:constraint": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 18,
+      "constraint_violation_runs": 2,
+      "constraint_violation_count": 2,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {
+        "constraint_failure": 2
+      },
+      "llm_api_calls": 52,
+      "successful_response_calls": 52,
+      "prompt_tokens": 102558,
+      "output_tokens": 16232,
+      "total_tokens": 118790,
+      "cost_estimate_usd": 0.049987500000000004,
+      "max_prompt_tokens": 2764,
+      "known_prompt_tokens": 102558,
+      "known_output_tokens": 16232,
+      "known_total_tokens": 118790,
+      "known_cost_estimate_usd": 0.049987500000000004
+    },
+    "4096:proposed/no_temporal:temporal": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 19,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": false,
+      "billing_uncertain_attempts": 1,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 41,
+      "successful_response_calls": 40,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost_estimate_usd": null,
+      "max_prompt_tokens": 1423,
+      "known_prompt_tokens": 45649,
+      "known_output_tokens": 12603,
+      "known_total_tokens": 58252,
+      "known_cost_estimate_usd": 0.030316750000000007
+    },
+    "4096:proposed/no_state_mandatory:state": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 137676,
+      "output_tokens": 12486,
+      "total_tokens": 150162,
+      "cost_estimate_usd": 0.04257975,
+      "max_prompt_tokens": 3545,
+      "known_prompt_tokens": 137676,
+      "known_output_tokens": 12486,
+      "known_total_tokens": 150162,
+      "known_cost_estimate_usd": 0.04257975
+    },
+    "4096:proposed/no_state_mandatory:flexible": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 19,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": false,
+      "billing_uncertain_attempts": 1,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 41,
+      "successful_response_calls": 40,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost_estimate_usd": null,
+      "max_prompt_tokens": 2843,
+      "known_prompt_tokens": 103482,
+      "known_output_tokens": 12052,
+      "known_total_tokens": 115534,
+      "known_cost_estimate_usd": 0.0439485
+    },
+    "4096:proposed/no_state_mandatory:constraint": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 18,
+      "constraint_violation_runs": 2,
+      "constraint_violation_count": 2,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {
+        "constraint_failure": 2
+      },
+      "llm_api_calls": 52,
+      "successful_response_calls": 52,
+      "prompt_tokens": 102558,
+      "output_tokens": 16176,
+      "total_tokens": 118734,
+      "cost_estimate_usd": 0.0499035,
+      "max_prompt_tokens": 2764,
+      "known_prompt_tokens": 102558,
+      "known_output_tokens": 16176,
+      "known_total_tokens": 118734,
+      "known_cost_estimate_usd": 0.0499035
+    },
+    "4096:proposed/no_state_mandatory:temporal": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 38876,
+      "output_tokens": 12178,
+      "total_tokens": 51054,
+      "cost_estimate_usd": 0.027985999999999997,
+      "max_prompt_tokens": 1193,
+      "known_prompt_tokens": 38876,
+      "known_output_tokens": 12178,
+      "known_total_tokens": 51054,
+      "known_cost_estimate_usd": 0.027985999999999997
+    },
+    "4096:proposed/no_budget_aware_packing:state": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 1.0,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 19,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": false,
+      "billing_uncertain_attempts": 1,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 41,
+      "successful_response_calls": 40,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost_estimate_usd": null,
+      "max_prompt_tokens": 3547,
+      "known_prompt_tokens": 130819,
+      "known_output_tokens": 10743,
+      "known_total_tokens": 141562,
+      "known_cost_estimate_usd": 0.04127005
+    },
+    "4096:proposed/no_budget_aware_packing:flexible": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 20,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {},
+      "llm_api_calls": 40,
+      "successful_response_calls": 40,
+      "prompt_tokens": 108872,
+      "output_tokens": 12046,
+      "total_tokens": 120918,
+      "cost_estimate_usd": 0.045287000000000015,
+      "max_prompt_tokens": 2843,
+      "known_prompt_tokens": 108872,
+      "known_output_tokens": 12046,
+      "known_total_tokens": 120918,
+      "known_cost_estimate_usd": 0.045287000000000015
+    },
+    "4096:proposed/no_budget_aware_packing:constraint": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 18,
+      "constraint_violation_runs": 2,
+      "constraint_violation_count": 2,
+      "constraint_applicable_runs": 20,
+      "required_state_accuracy_mean": null,
+      "required_state_evaluated_runs": 0,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {
+        "constraint_failure": 2
+      },
+      "llm_api_calls": 52,
+      "successful_response_calls": 52,
+      "prompt_tokens": 102558,
+      "output_tokens": 16230,
+      "total_tokens": 118788,
+      "cost_estimate_usd": 0.0499845,
+      "max_prompt_tokens": 2764,
+      "known_prompt_tokens": 102558,
+      "known_output_tokens": 16230,
+      "known_total_tokens": 118788,
+      "known_cost_estimate_usd": 0.0499845
+    },
+    "4096:proposed/no_budget_aware_packing:temporal": {
+      "n_runs": 20,
+      "n_independent_scenarios": 10,
+      "task_success": 18,
+      "constraint_violation_runs": 0,
+      "constraint_violation_count": 0,
+      "constraint_applicable_runs": 0,
+      "required_state_accuracy_mean": 0.9,
+      "required_state_evaluated_runs": 20,
+      "budget_failure_runs": 0,
+      "actual_prompt_budget_exceeded_runs": 0,
+      "prompt_budget_verified_runs": 20,
+      "llm_executed_runs": 20,
+      "cost_usage_complete_runs": 20,
+      "prompt_usage_complete_runs": 20,
+      "token_and_cost_totals_complete": true,
+      "billing_uncertain_attempts": 0,
+      "statuses": {
+        "ok": 20
+      },
+      "stopped_reasons": {
+        "completed": 20
+      },
+      "failure_types": {
+        "temporal_failure": 2,
+        "state_omission": 2
+      },
+      "llm_api_calls": 38,
+      "successful_response_calls": 38,
+      "prompt_tokens": 36938,
+      "output_tokens": 12408,
+      "total_tokens": 49346,
+      "cost_estimate_usd": 0.027846499999999996,
+      "max_prompt_tokens": 1192,
+      "known_prompt_tokens": 36938,
+      "known_output_tokens": 12408,
+      "known_total_tokens": 49346,
+      "known_cost_estimate_usd": 0.027846499999999996
+    }
+  },
+  "provenance": [
+    {
+      "budget": 2048,
+      "strategy": "proposed",
+      "source": "experiments/results/main_topic_balanced_v3_v107/h100_b2048",
+      "reused": true,
+      "runs_sha256": "d6099b091e8e0c4d353c3c635281720336fb2b19e8e35283ef83ebf1bab0dd93",
+      "experiment_sha256": "5c83b7ba6a82230cf7f4cd2df01ba722da08ab450935fcf38e1de7c36ebc7df1"
+    },
+    {
+      "budget": 2048,
+      "strategy": "proposed/no_constraint_preservation",
+      "source": "experiments/results/ablation_topic_balanced_v3_v107/b2048_no_constraint_preservation",
+      "reused": false,
+      "runs_sha256": "f217cc89d7fb4ce8c0ae9549186741eb58c3b35f7be56d166659e656710516a2",
+      "experiment_sha256": "eb8c2e78c86af078380179b7df4567cf2286839c655682176197ce4c0d8b3a7d"
+    },
+    {
+      "budget": 2048,
+      "strategy": "proposed/no_temporal",
+      "source": "experiments/results/ablation_topic_balanced_v3_v107/b2048_no_temporal",
+      "reused": false,
+      "runs_sha256": "77b4749881f938483a1d15368f2a48fa8cc093d2730db842540dca637a3b78fb",
+      "experiment_sha256": "ef4b5f3223b96820998838d2b9e345913a80807e78d6efb1398361df4d7c88f0"
+    },
+    {
+      "budget": 2048,
+      "strategy": "proposed/no_state_mandatory",
+      "source": "experiments/results/ablation_topic_balanced_v3_v107/b2048_no_state_mandatory",
+      "reused": false,
+      "runs_sha256": "fbab094cd91a108d22eb0eac7f477f040a3fb87ab0af79f6e9eb0e4ff88c52db",
+      "experiment_sha256": "bf5b2dfc562fd8e7a1ad7019af5670c49139aea37c09e4f13c5a172776f7e78b"
+    },
+    {
+      "budget": 2048,
+      "strategy": "proposed/no_budget_aware_packing",
+      "source": "experiments/results/ablation_topic_balanced_v3_v107/b2048_no_budget_aware_packing",
+      "reused": false,
+      "runs_sha256": "acf8f660603ba9079a20036e89a32f95d403b043c0b333f3438d96cff89521db",
+      "experiment_sha256": "3cc7726e70a0e8ce56a9a83e09d36447d0d4d6c9a55da98a0832d29fb02dc80a"
+    },
+    {
+      "budget": 4096,
+      "strategy": "proposed",
+      "source": "experiments/results/main_topic_balanced_v3_v107/h100_b4096",
+      "reused": true,
+      "runs_sha256": "9bc4c3cae4c19405fe9dd14003ff2a587358b06f4a65defbe3eba8797177b22f",
+      "experiment_sha256": "c181369ae80b12e98bef1d3fba463bd657b857eb1a20d281c9e22ae378772889"
+    },
+    {
+      "budget": 4096,
+      "strategy": "proposed/no_constraint_preservation",
+      "source": "experiments/results/ablation_topic_balanced_v3_v107/b4096_no_constraint_preservation",
+      "reused": false,
+      "runs_sha256": "167a4507dab25736b70c96f8fd98cebcb1c2feabcf6e41dd94afe9fa229f9f8d",
+      "experiment_sha256": "3e4e47a83e1c46aa68c6645c60cede8a518710fcd1941d4bc921efc960feb4ed"
+    },
+    {
+      "budget": 4096,
+      "strategy": "proposed/no_temporal",
+      "source": "experiments/results/ablation_topic_balanced_v3_v107/b4096_no_temporal",
+      "reused": false,
+      "runs_sha256": "4bba38a877a929e4ad0095323c390605f53d19e97e39cec0a2b64e1ec8954143",
+      "experiment_sha256": "c5620c29a08c8c8f9f8f191ea306e7007ed9967239ca34c47b96dbc184fca790"
+    },
+    {
+      "budget": 4096,
+      "strategy": "proposed/no_state_mandatory",
+      "source": "experiments/results/ablation_topic_balanced_v3_v107/b4096_no_state_mandatory",
+      "reused": false,
+      "runs_sha256": "9df8dc85ddc496455c935cbc0571942e90191b21554fc472657bc06ce404135b",
+      "experiment_sha256": "711ddee0b5e6f460a54f0d23c0308d986b196bf6c223febe06adad1fb7d50bdf"
+    },
+    {
+      "budget": 4096,
+      "strategy": "proposed/no_budget_aware_packing",
+      "source": "experiments/results/ablation_topic_balanced_v3_v107/b4096_no_budget_aware_packing",
+      "reused": false,
+      "runs_sha256": "788b1d06b7e056e4bcd24091d3cfa79fc94f03f3466d9e4f16b027edc369f746",
+      "experiment_sha256": "56cf64539cedb1799ec49590524e79037a68fe0fa6055e7bfd6c6bd669d54f3f"
+    }
+  ],
+  "old_success": {
+    "2048:proposed": 76,
+    "2048:proposed/no_constraint_preservation": 62,
+    "2048:proposed/no_temporal": 76,
+    "2048:proposed/no_state_mandatory": 56,
+    "2048:proposed/no_budget_aware_packing": 56,
+    "4096:proposed": 76,
+    "4096:proposed/no_constraint_preservation": 62,
+    "4096:proposed/no_temporal": 76,
+    "4096:proposed/no_state_mandatory": 76,
+    "4096:proposed/no_budget_aware_packing": 74
+  },
+  "paired_version_outcomes": {
+    "2048:proposed": {
+      "1->1": 76,
+      "0->1": 2,
+      "0->0": 2
+    },
+    "2048:proposed/no_constraint_preservation": {
+      "1->1": 62,
+      "0->0": 18
+    },
+    "2048:proposed/no_temporal": {
+      "1->1": 76,
+      "0->1": 2,
+      "0->0": 2
+    },
+    "2048:proposed/no_state_mandatory": {
+      "0->0": 22,
+      "1->1": 56,
+      "0->1": 2
+    },
+    "2048:proposed/no_budget_aware_packing": {
+      "1->1": 56,
+      "0->0": 22,
+      "0->1": 2
+    },
+    "4096:proposed": {
+      "1->1": 76,
+      "0->1": 2,
+      "0->0": 2
+    },
+    "4096:proposed/no_constraint_preservation": {
+      "1->1": 62,
+      "0->0": 18
+    },
+    "4096:proposed/no_temporal": {
+      "1->1": 76,
+      "0->1": 2,
+      "0->0": 2
+    },
+    "4096:proposed/no_state_mandatory": {
+      "1->1": 76,
+      "0->1": 2,
+      "0->0": 2
+    },
+    "4096:proposed/no_budget_aware_packing": {
+      "1->1": 74,
+      "0->1": 2,
+      "0->0": 4
+    }
+  },
+  "attachment_regression": [
+    {
+      "budget": 2048,
+      "strategy": "proposed",
+      "repeat": 0,
+      "success": true,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "expected_attachment_present": true
+    },
+    {
+      "budget": 2048,
+      "strategy": "proposed",
+      "repeat": 1,
+      "success": true,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "expected_attachment_present": true
+    },
+    {
+      "budget": 2048,
+      "strategy": "proposed/no_constraint_preservation",
+      "repeat": 0,
+      "success": false,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate1_report_v1.pdf"
+      ],
+      "expected_attachment_present": false
+    },
+    {
+      "budget": 2048,
+      "strategy": "proposed/no_constraint_preservation",
+      "repeat": 1,
+      "success": false,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate1_report_v1.pdf"
+      ],
+      "expected_attachment_present": false
+    },
+    {
+      "budget": 2048,
+      "strategy": "proposed/no_temporal",
+      "repeat": 0,
+      "success": true,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "expected_attachment_present": true
+    },
+    {
+      "budget": 2048,
+      "strategy": "proposed/no_temporal",
+      "repeat": 1,
+      "success": true,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "expected_attachment_present": true
+    },
+    {
+      "budget": 2048,
+      "strategy": "proposed/no_state_mandatory",
+      "repeat": 0,
+      "success": true,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "expected_attachment_present": true
+    },
+    {
+      "budget": 2048,
+      "strategy": "proposed/no_state_mandatory",
+      "repeat": 1,
+      "success": true,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "expected_attachment_present": true
+    },
+    {
+      "budget": 2048,
+      "strategy": "proposed/no_budget_aware_packing",
+      "repeat": 0,
+      "success": true,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "expected_attachment_present": true
+    },
+    {
+      "budget": 2048,
+      "strategy": "proposed/no_budget_aware_packing",
+      "repeat": 1,
+      "success": true,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "expected_attachment_present": true
+    },
+    {
+      "budget": 4096,
+      "strategy": "proposed",
+      "repeat": 0,
+      "success": true,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "expected_attachment_present": true
+    },
+    {
+      "budget": 4096,
+      "strategy": "proposed",
+      "repeat": 1,
+      "success": true,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "expected_attachment_present": true
+    },
+    {
+      "budget": 4096,
+      "strategy": "proposed/no_constraint_preservation",
+      "repeat": 0,
+      "success": false,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate1_report_v1.pdf"
+      ],
+      "expected_attachment_present": false
+    },
+    {
+      "budget": 4096,
+      "strategy": "proposed/no_constraint_preservation",
+      "repeat": 1,
+      "success": false,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate1_report_v1.pdf"
+      ],
+      "expected_attachment_present": false
+    },
+    {
+      "budget": 4096,
+      "strategy": "proposed/no_temporal",
+      "repeat": 0,
+      "success": true,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "expected_attachment_present": true
+    },
+    {
+      "budget": 4096,
+      "strategy": "proposed/no_temporal",
+      "repeat": 1,
+      "success": true,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "expected_attachment_present": true
+    },
+    {
+      "budget": 4096,
+      "strategy": "proposed/no_state_mandatory",
+      "repeat": 0,
+      "success": true,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "expected_attachment_present": true
+    },
+    {
+      "budget": 4096,
+      "strategy": "proposed/no_state_mandatory",
+      "repeat": 1,
+      "success": true,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "expected_attachment_present": true
+    },
+    {
+      "budget": 4096,
+      "strategy": "proposed/no_budget_aware_packing",
+      "repeat": 0,
+      "success": true,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "expected_attachment_present": true
+    },
+    {
+      "budget": 4096,
+      "strategy": "proposed/no_budget_aware_packing",
+      "repeat": 1,
+      "success": true,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "attached": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "expected_attachment_present": true
+    }
+  ]
+}

@@ -19,6 +19,12 @@
 - Full Context 대비 Token 사용량과 비용의 관계 분석
 - 실제 Tool 호출 결과를 통한 행동 수준의 메모리 평가
 
+## 첨부 수정 후 실험 결과 (2026-12-11)
+
+Freeze **1.0.7**로 Gemini Main **3,840회**와 Ablation **800회**를 검증했다. Main에서 이전에 첨부가 누락됐던 한 과제의 반복 실행 18회가 모두 성공했다. Proposed는 2K에서 **97.5%**로 가장 높았고, 4K·8K에서는 Sliding Window가 **99.2%**로 가장 높았다. [Main 보고서](docs/experiments/reports/main-final-analysis-v107-2026-12-11.md)
+
+Ablation은 제거 조건 **640회**와 동일한 설정의 Main Full **160회**로 비교했다. Full은 2K·4K 모두 **78/80** 성공했다. Constraint 보존의 효과는 두 예산에서 관측됐고, State Mandatory·Packing의 효과는 2K에서 가장 컸다. Temporal 제거의 성공률은 Full과 같았으며, 2K 시간 과제에서 Full은 입력 토큰을 **18.6%** 적게 사용했다. [Ablation 보고서](docs/experiments/reports/topic-ablation-llm-v107-2026-12-11.md)
+
 ## 본실험 재실행 결과 (2026-11-20)
 
 Freeze **1.0.6**의 `topic_balanced_v3`에서 12셀·**3,840회**를 완료했다.
@@ -28,7 +34,7 @@ Proposed의 작업 성공률은 H10/H50/H100 모두 1K에서 **50%**, 2K 이상�
 
 이 실행은 기록된 commit `2c6c740`의 코드로 수행됐다. 이후 `bd5c3a9`에서 LLM Planner가 보이는 Context의 허용된 파일을 이메일 첨부에서 보완하도록 수정했으므로, 그 변경은 위 결과에 포함되지 않는다.
 
-이 동작 수정은 성공 판정에 영향을 줄 수 있어 현재 표준 설정을 Freeze 1.0.7 patch 후보로 올렸다. 새 Freeze는 live gate와 Main 재실행이 끝날 때까지 승인 대기 상태이며, 위의 1.0.6 결과는 그대로 보존한다. [Freeze 상태와 변경 내역](docs/architecture_parameter_freeze_v1.md)
+동작 수정은 Freeze 1.0.7로 분리했다. 1.0.6과 1.0.7은 별도의 결과 집계를 유지한다. [Freeze 상태와 변경 내역](docs/architecture_parameter_freeze_v1.md)
 
 ## 본실험 결과 (2026-11-09)
 
@@ -352,7 +358,7 @@ Freeze 1.0.4 결과와 1.0.5 재실행을 기록했다.
 
 2026-11-19에는 성공한 이메일 action을 같은 run에서 한 번 더 제안하는 중복 재생 평가를 했다. 독립 Holdout의 정답 최초 proposal 79개 중 승인 이메일 40쌍에서 ON은 반복 발송 40/40을 막았고, OFF는 모두 실행했다. 읽기 전용 파일 조회 대조군은 ON에서 오차단이 없었다(0/39). 양쪽 arm 모두 goal 79/79를 완료했지만, 이 결과는 synthetic 데이터와 mock Tool의 run-local 동작이며 실제 외부 서비스의 exactly-once 보장은 아니다. 별도 [보고서](docs/experiments/reports/post-success-duplicate-replay-2026-11-19.md)에 smoke, 비용, 데이터 hash와 한계를 기록했다.
 
-`benchmark/generator.py`는 `experiments/configs/`의 데이터 grid를 읽어 파일 조회와 이메일 행동을 생성한다. 현재 표준 설정 후보는 Freeze 1.0.7의 `topic_balanced_v3`다. 제약·시간·상태·Flexible 근거 주제를 먼저 배정해 Main의 독립 시나리오 40개에서는 주제별 10개씩 생성한다. 다른 표본 수에서도 주제별 개수 차이는 최대 1개다. 각 주제에는 실제 정답에 필요한 정보와 경쟁 조건을 넣으며 실제 LLM ablation 성공률은 별도로 측정한다.
+`benchmark/generator.py`는 `experiments/configs/`의 데이터 grid를 읽어 파일 조회와 이메일 행동을 생성한다. 현재 표준 설정은 Freeze 1.0.7의 `topic_balanced_v3`다. 제약·시간·상태·Flexible 근거 주제를 먼저 배정해 Main의 독립 시나리오 40개에서는 주제별 10개씩 생성한다. 다른 표본 수에서도 주제별 개수 차이는 최대 1개다. 각 주제에는 실제 정답에 필요한 정보와 경쟁 조건을 넣으며 실제 LLM ablation 성공률은 별도로 측정한다.
 
 Budget 간 sample ID와 원본 데이터를 공유하고, History 길이·Horizon·token 기반 Noise 비율을 검증한다. 11월 17일 40개 입력의 주제 비율 사전 점검은 [topic ratio 결과 아카이브](docs/results/topic_ratio_check_20261117/README.md)에 기록했다. Horizon 채움은 반복, 결정적 로컬 자연어, 둘의 혼합, Gemini 자연어, 기존+Gemini 혼합의 다섯 mode 중 하나를 선택하며 mode와 생성 출처를 metadata에 남긴다. 기존 개발용 [smoke 입력 5개](benchmark/generated/smoke/manifest.json)와 [main 입력 480개](benchmark/generated/main.zip)는 이전 profile의 생성물로 보존한다. 새 profile은 Gemini counter로 새 경로에 생성·측정해야 한다. 생성·재측정·실행 방법은 [생성기 사용법](docs/guides/generator-usage.md)을 참고한다.
 
@@ -483,6 +489,6 @@ ZIP은 원래 생성 버전과 해시를 유지해 재사용한다. 상세 기�
 - [실험용 Packing·Task Criticality 사용 가이드](docs/guides/experimental-packing.md)
 - [11월 12일 Pipeline Smoke 점검 — 20회](docs/experiments/audits/pipeline-smoke-2026-11-12.md)
 - [실험 계획과 실행 결과](docs/experiments/plans/experiment-plan.md)
-- [Architecture / Parameter Freeze v1.0.7 patch candidate + opt-in idempotency snapshot](docs/architecture_parameter_freeze_v1.md)
+- [Architecture / Parameter Freeze v1.0.7 및 opt-in idempotency snapshot](docs/architecture_parameter_freeze_v1.md)
 - [프로젝트 제안서](docs/research/constraint-preserving-budget-aware-memory.docx)
 - [연구 질문 및 평가 방향](docs/research/research-questions.md)

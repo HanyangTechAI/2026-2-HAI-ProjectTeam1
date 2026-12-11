@@ -1,0 +1,130 @@
+[
+  {
+    "context_token_budget": 2048,
+    "baseline": "proposed/no_constraint_preservation",
+    "delta_success": {
+      "mean": 0.2,
+      "ci95": [
+        0.075,
+        0.325
+      ],
+      "n": 80,
+      "n_samples": 40
+    },
+    "n_pairs": 80,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "baseline": "proposed/no_temporal",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 80,
+      "n_samples": 40
+    },
+    "n_pairs": 80,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "baseline": "proposed/no_state_mandatory",
+    "delta_success": {
+      "mean": 0.25,
+      "ci95": [
+        0.125,
+        0.4
+      ],
+      "n": 80,
+      "n_samples": 40
+    },
+    "n_pairs": 80,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "baseline": "proposed/no_budget_aware_packing",
+    "delta_success": {
+      "mean": 0.25,
+      "ci95": [
+        0.125,
+        0.4
+      ],
+      "n": 80,
+      "n_samples": 40
+    },
+    "n_pairs": 80,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "baseline": "proposed/no_constraint_preservation",
+    "delta_success": {
+      "mean": 0.2,
+      "ci95": [
+        0.1,
+        0.325
+      ],
+      "n": 80,
+      "n_samples": 40
+    },
+    "n_pairs": 80,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "baseline": "proposed/no_temporal",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 80,
+      "n_samples": 40
+    },
+    "n_pairs": 80,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "baseline": "proposed/no_state_mandatory",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 80,
+      "n_samples": 40
+    },
+    "n_pairs": 80,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "baseline": "proposed/no_budget_aware_packing",
+    "delta_success": {
+      "mean": 0.025,
+      "ci95": [
+        0.0,
+        0.075
+      ],
+      "n": 80,
+      "n_samples": 40
+    },
+    "n_pairs": 80,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  }
+]
