@@ -1,0 +1,9366 @@
+[
+  {
+    "strategy": "proposed",
+    "context_token_budget": 1024,
+    "history_length_tokens": 25000,
+    "horizon_turns": 10,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.5,
+        "ci95": [
+          0.35,
+          0.65
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.5,
+        "ci95": [
+          0.3,
+          0.7
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.625,
+        "ci95": [
+          0.475,
+          0.775
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.05,
+          0.45
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.5,
+        "ci95": [
+          0.2,
+          0.8
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.5,
+        "ci95": [
+          0.3,
+          0.7
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.5,
+        "ci95": [
+          0.2,
+          0.8
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 943.6,
+        "ci95": [
+          924.7,
+          960.3
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "output_tokens": {
+        "mean": 342.1,
+        "ci95": [
+          272.075,
+          407.85
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 1937.9897176739178,
+        "ci95": [
+          1505.4201363913307,
+          2332.822184245015
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0007996875,
+        "ci95": [
+          0.0006361875,
+          0.00095346875
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "budget_failure": 40,
+      "selection_failure": 50,
+      "state_omission": 20,
+      "budget_selection_failure": 10
+    }
+  },
+  {
+    "strategy": "sliding_window",
+    "context_token_budget": 1024,
+    "history_length_tokens": 25000,
+    "horizon_turns": 10,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.15,
+        "ci95": [
+          0.05,
+          0.275
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.4666666666666666,
+        "ci95": [
+          0.3333333333333333,
+          0.6
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.25,
+        "ci95": [
+          0.05,
+          0.45
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "selection_failure": {
+        "mean": 0.925,
+        "ci95": [
+          0.825,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.9090909090909091,
+        "ci95": [
+          0.8181818181818182,
+          1.0
+        ],
+        "n": 66,
+        "n_samples": 33
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 0.5,
+        "ci95": [
+          0.2,
+          0.8
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.3,
+        "ci95": [
+          0.0,
+          0.6
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "state_omission_rate": {
+        "mean": 0.2,
+        "ci95": [
+          0.05,
+          0.4
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.55,
+        "ci95": [
+          0.3,
+          0.75
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "mrr": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 847.3636363636364,
+        "ci95": [
+          810.6666666666666,
+          882.9090909090909
+        ],
+        "n": 66,
+        "n_samples": 33
+      },
+      "output_tokens": {
+        "mean": 644.4487179487179,
+        "ci95": [
+          568.1645569620254,
+          723.5
+        ],
+        "n": 78,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 5184.812302014325,
+        "ci95": [
+          3571.2490817939397,
+          7348.128611363063
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0014614679487179488,
+        "ci95": [
+          0.001291493670886076,
+          0.0016524367088607596
+        ],
+        "n": 78,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 74,
+      "budget_selection_failure": 60,
+      "state_error": 22,
+      "budget_failure": 14,
+      "constraint_failure": 18,
+      "state_omission": 8,
+      "temporal_failure": 10
+    }
+  },
+  {
+    "strategy": "vector_top_k",
+    "context_token_budget": 1024,
+    "history_length_tokens": 25000,
+    "horizon_turns": 10,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.425,
+        "ci95": [
+          0.275,
+          0.575
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.4333333333333333,
+        "ci95": [
+          0.3,
+          0.5666666666666667
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.35,
+        "ci95": [
+          0.15,
+          0.55
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.825,
+        "ci95": [
+          0.7,
+          0.925
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.6388888888888888,
+        "ci95": [
+          0.4722222222222222,
+          0.7777777777777778
+        ],
+        "n": 72,
+        "n_samples": 36
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.2,
+        "ci95": [
+          0.0,
+          0.4
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 0.7,
+        "ci95": [
+          0.4,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.2,
+        "ci95": [
+          0.05,
+          0.4
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.3,
+        "ci95": [
+          0.1,
+          0.5
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 912.7222222222222,
+        "ci95": [
+          883.5833333333334,
+          939.1666666666666
+        ],
+        "n": 72,
+        "n_samples": 36
+      },
+      "output_tokens": {
+        "mean": 667.2,
+        "ci95": [
+          592.875,
+          744.225
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 3940.8899801856023,
+        "ci95": [
+          3496.2775040839915,
+          4459.407718751027
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0015239437499999999,
+        "ci95": [
+          0.0013632874999999999,
+          0.0016963
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 66,
+      "budget_selection_failure": 46,
+      "state_error": 12,
+      "budget_failure": 8,
+      "constraint_failure": 18,
+      "temporal_failure": 6,
+      "stale_state_usage": 6,
+      "state_omission": 8
+    }
+  },
+  {
+    "strategy": "utility_per_token",
+    "context_token_budget": 1024,
+    "history_length_tokens": 25000,
+    "horizon_turns": 10,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.325,
+        "ci95": [
+          0.175,
+          0.475
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.4666666666666666,
+        "ci95": [
+          0.3333333333333333,
+          0.6
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.1,
+        "ci95": [
+          0.0,
+          0.25
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.875,
+        "ci95": [
+          0.775,
+          0.975
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.7352941176470589,
+        "ci95": [
+          0.5882352941176471,
+          0.8823529411764706
+        ],
+        "n": 68,
+        "n_samples": 34
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.3333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.6
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 0.2,
+        "ci95": [
+          0.0,
+          0.5
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.25,
+        "ci95": [
+          0.1,
+          0.45
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.4,
+        "ci95": [
+          0.2,
+          0.6
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 904.0882352941177,
+        "ci95": [
+          876.7647058823529,
+          930.5882352941177
+        ],
+        "n": 68,
+        "n_samples": 34
+      },
+      "output_tokens": {
+        "mean": 656.675,
+        "ci95": [
+          584.7,
+          731.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4127.452807398367,
+        "ci95": [
+          3330.2019395516254,
+          5293.799093354028
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.00149986875,
+        "ci95": [
+          0.0013315625,
+          0.0016810437500000002
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 70,
+      "budget_selection_failure": 50,
+      "state_error": 16,
+      "budget_failure": 12,
+      "constraint_failure": 18,
+      "temporal_failure": 16,
+      "stale_state_usage": 10,
+      "state_omission": 10
+    }
+  },
+  {
+    "strategy": "proposed",
+    "context_token_budget": 1024,
+    "history_length_tokens": 25000,
+    "horizon_turns": 50,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.5,
+        "ci95": [
+          0.35,
+          0.65
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.5,
+        "ci95": [
+          0.3,
+          0.7
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.625,
+        "ci95": [
+          0.475,
+          0.775
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.05,
+          0.45
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.5,
+        "ci95": [
+          0.2,
+          0.8
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.5,
+        "ci95": [
+          0.3,
+          0.75
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.5,
+        "ci95": [
+          0.2,
+          0.8
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 943.6,
+        "ci95": [
+          925.25,
+          960.85
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "output_tokens": {
+        "mean": 342.1,
+        "ci95": [
+          270.15,
+          412.6
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 2479.647378073423,
+        "ci95": [
+          1646.3996791229874,
+          3756.684447322914
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0007996875,
+        "ci95": [
+          0.00063976875,
+          0.0009541875
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "budget_failure": 40,
+      "selection_failure": 50,
+      "state_omission": 20,
+      "budget_selection_failure": 10
+    }
+  },
+  {
+    "strategy": "sliding_window",
+    "context_token_budget": 1024,
+    "history_length_tokens": 25000,
+    "horizon_turns": 50,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.1,
+        "ci95": [
+          0.025,
+          0.2
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.5333333333333333,
+        "ci95": [
+          0.4333333333333333,
+          0.6333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.2,
+        "ci95": [
+          0.05,
+          0.4
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "selection_failure": {
+        "mean": 0.925,
+        "ci95": [
+          0.825,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.90625,
+        "ci95": [
+          0.78125,
+          1.0
+        ],
+        "n": 64,
+        "n_samples": 32
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 0.4,
+        "ci95": [
+          0.1,
+          0.7
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.3,
+        "ci95": [
+          0.0,
+          0.6
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "state_omission_rate": {
+        "mean": 0.25,
+        "ci95": [
+          0.1,
+          0.45
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.55,
+        "ci95": [
+          0.35,
+          0.75
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "mrr": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 863.75,
+        "ci95": [
+          828.0,
+          897.0625
+        ],
+        "n": 64,
+        "n_samples": 32
+      },
+      "output_tokens": {
+        "mean": 631.253164556962,
+        "ci95": [
+          553.3846153846154,
+          717.6233766233767
+        ],
+        "n": 79,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4740.462572489196,
+        "ci95": [
+          3363.295431359438,
+          6628.238453718222
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0014631613924050632,
+        "ci95": [
+          0.0012866187499999998,
+          0.0016402115384615385
+        ],
+        "n": 79,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 74,
+      "budget_selection_failure": 58,
+      "state_error": 22,
+      "budget_failure": 16,
+      "constraint_failure": 20,
+      "state_omission": 10,
+      "approval_failure": 8,
+      "temporal_failure": 12
+    }
+  },
+  {
+    "strategy": "vector_top_k",
+    "context_token_budget": 1024,
+    "history_length_tokens": 25000,
+    "horizon_turns": 50,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.425,
+        "ci95": [
+          0.275,
+          0.575
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.4333333333333333,
+        "ci95": [
+          0.3,
+          0.5666666666666667
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.35,
+        "ci95": [
+          0.15,
+          0.6
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.825,
+        "ci95": [
+          0.7,
+          0.925
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.6388888888888888,
+        "ci95": [
+          0.4722222222222222,
+          0.7777777777777778
+        ],
+        "n": 72,
+        "n_samples": 36
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.2,
+        "ci95": [
+          0.0,
+          0.4
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 0.7,
+        "ci95": [
+          0.4,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.2,
+        "ci95": [
+          0.05,
+          0.4
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.3,
+        "ci95": [
+          0.1,
+          0.5
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 912.7222222222222,
+        "ci95": [
+          883.4444444444445,
+          940.8888888888889
+        ],
+        "n": 72,
+        "n_samples": 36
+      },
+      "output_tokens": {
+        "mean": 668.6025641025641,
+        "ci95": [
+          595.1538461538462,
+          746.225
+        ],
+        "n": 78,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 6203.384203571477,
+        "ci95": [
+          4088.64037342355,
+          8664.542849782447
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0015282339743589743,
+        "ci95": [
+          0.0013634638157894736,
+          0.0017146513157894738
+        ],
+        "n": 78,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 66,
+      "budget_selection_failure": 46,
+      "state_error": 12,
+      "budget_failure": 8,
+      "constraint_failure": 18,
+      "temporal_failure": 6,
+      "stale_state_usage": 6,
+      "state_omission": 8
+    }
+  },
+  {
+    "strategy": "utility_per_token",
+    "context_token_budget": 1024,
+    "history_length_tokens": 25000,
+    "horizon_turns": 50,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.325,
+        "ci95": [
+          0.175,
+          0.475
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.4666666666666666,
+        "ci95": [
+          0.3333333333333333,
+          0.6
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.1,
+        "ci95": [
+          0.0,
+          0.25
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.875,
+        "ci95": [
+          0.775,
+          0.975
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.7352941176470589,
+        "ci95": [
+          0.5882352941176471,
+          0.8823529411764706
+        ],
+        "n": 68,
+        "n_samples": 34
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.3333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.5333333333333333
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 0.2,
+        "ci95": [
+          0.0,
+          0.5
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.25,
+        "ci95": [
+          0.1,
+          0.45
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.4,
+        "ci95": [
+          0.2,
+          0.6
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 904.0882352941177,
+        "ci95": [
+          877.1764705882352,
+          929.8823529411765
+        ],
+        "n": 68,
+        "n_samples": 34
+      },
+      "output_tokens": {
+        "mean": 656.675,
+        "ci95": [
+          582.6,
+          737.9
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4518.533303699223,
+        "ci95": [
+          3516.723730301601,
+          5845.059338614374
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.00149986875,
+        "ci95": [
+          0.0013355250000000002,
+          0.0016781500000000002
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 70,
+      "budget_selection_failure": 50,
+      "state_error": 16,
+      "budget_failure": 12,
+      "constraint_failure": 18,
+      "temporal_failure": 16,
+      "stale_state_usage": 10,
+      "state_omission": 10
+    }
+  },
+  {
+    "strategy": "proposed",
+    "context_token_budget": 1024,
+    "history_length_tokens": 25000,
+    "horizon_turns": 100,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.5,
+        "ci95": [
+          0.35,
+          0.65
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.5,
+        "ci95": [
+          0.3,
+          0.75
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.625,
+        "ci95": [
+          0.475,
+          0.75
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.1,
+          0.45
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.5,
+        "ci95": [
+          0.2,
+          0.8
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.5,
+        "ci95": [
+          0.3,
+          0.7
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.5,
+        "ci95": [
+          0.2,
+          0.8
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 943.6,
+        "ci95": [
+          925.4,
+          960.8
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "output_tokens": {
+        "mean": 342.1,
+        "ci95": [
+          274.125,
+          406.125
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 1953.4081832862285,
+        "ci95": [
+          1544.9062452469661,
+          2333.187583275867
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0007996875,
+        "ci95": [
+          0.0006333,
+          0.00095021875
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "budget_failure": 40,
+      "selection_failure": 50,
+      "state_omission": 20,
+      "budget_selection_failure": 10
+    }
+  },
+  {
+    "strategy": "sliding_window",
+    "context_token_budget": 1024,
+    "history_length_tokens": 25000,
+    "horizon_turns": 100,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.1,
+        "ci95": [
+          0.025,
+          0.2
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.4333333333333333,
+        "ci95": [
+          0.3,
+          0.5666666666666667
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.2,
+        "ci95": [
+          0.05,
+          0.4
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "selection_failure": {
+        "mean": 0.925,
+        "ci95": [
+          0.85,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.90625,
+        "ci95": [
+          0.8125,
+          1.0
+        ],
+        "n": 64,
+        "n_samples": 32
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 0.4,
+        "ci95": [
+          0.1,
+          0.7
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.3,
+        "ci95": [
+          0.1,
+          0.6
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "state_omission_rate": {
+        "mean": 0.25,
+        "ci95": [
+          0.1,
+          0.45
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.55,
+        "ci95": [
+          0.35,
+          0.75
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "mrr": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 862.5625,
+        "ci95": [
+          827.0,
+          895.21875
+        ],
+        "n": 64,
+        "n_samples": 32
+      },
+      "output_tokens": {
+        "mean": 636.1,
+        "ci95": [
+          543.9,
+          731.875
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4579.080030246405,
+        "ci95": [
+          3383.9708770348807,
+          6155.239986454399
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.00147389375,
+        "ci95": [
+          0.001286875,
+          0.00169873125
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 74,
+      "budget_selection_failure": 58,
+      "state_error": 22,
+      "budget_failure": 16,
+      "constraint_failure": 18,
+      "state_omission": 10,
+      "temporal_failure": 12
+    }
+  },
+  {
+    "strategy": "vector_top_k",
+    "context_token_budget": 1024,
+    "history_length_tokens": 25000,
+    "horizon_turns": 100,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.425,
+        "ci95": [
+          0.275,
+          0.575
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.4333333333333333,
+        "ci95": [
+          0.3,
+          0.5666666666666667
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.35,
+        "ci95": [
+          0.15,
+          0.55
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.825,
+        "ci95": [
+          0.7,
+          0.925
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.6388888888888888,
+        "ci95": [
+          0.4722222222222222,
+          0.8055555555555556
+        ],
+        "n": 72,
+        "n_samples": 36
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.2,
+        "ci95": [
+          0.0,
+          0.4
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 0.7,
+        "ci95": [
+          0.4,
+          0.9
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.2,
+        "ci95": [
+          0.05,
+          0.4
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.3,
+        "ci95": [
+          0.1,
+          0.5
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 912.7222222222222,
+        "ci95": [
+          884.1944444444445,
+          939.8888888888889
+        ],
+        "n": 72,
+        "n_samples": 36
+      },
+      "output_tokens": {
+        "mean": 667.2,
+        "ci95": [
+          593.7,
+          745.525
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4137.6036953384755,
+        "ci95": [
+          3449.2868114502926,
+          5135.92875942777
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0015239437499999999,
+        "ci95": [
+          0.001364725,
+          0.0017051937499999999
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 66,
+      "budget_selection_failure": 46,
+      "state_error": 12,
+      "budget_failure": 8,
+      "constraint_failure": 18,
+      "temporal_failure": 6,
+      "stale_state_usage": 6,
+      "state_omission": 8
+    }
+  },
+  {
+    "strategy": "utility_per_token",
+    "context_token_budget": 1024,
+    "history_length_tokens": 25000,
+    "horizon_turns": 100,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.325,
+        "ci95": [
+          0.2,
+          0.475
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.4666666666666666,
+        "ci95": [
+          0.3333333333333333,
+          0.6
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.1,
+        "ci95": [
+          0.0,
+          0.25
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.875,
+        "ci95": [
+          0.775,
+          0.975
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.7352941176470589,
+        "ci95": [
+          0.5882352941176471,
+          0.8823529411764706
+        ],
+        "n": 68,
+        "n_samples": 34
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.3333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.6
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 0.2,
+        "ci95": [
+          0.0,
+          0.5
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.25,
+        "ci95": [
+          0.05,
+          0.45
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.4,
+        "ci95": [
+          0.2,
+          0.6
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.6555555555555556,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 904.0882352941177,
+        "ci95": [
+          877.2352941176471,
+          930.5
+        ],
+        "n": 68,
+        "n_samples": 34
+      },
+      "output_tokens": {
+        "mean": 656.675,
+        "ci95": [
+          585.05,
+          735.675
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 3985.1314551080577,
+        "ci95": [
+          3345.40711457812,
+          4938.520748898009
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.00149986875,
+        "ci95": [
+          0.001333075,
+          0.00168056875
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 70,
+      "budget_selection_failure": 50,
+      "state_error": 16,
+      "budget_failure": 12,
+      "constraint_failure": 18,
+      "temporal_failure": 16,
+      "stale_state_usage": 10,
+      "state_omission": 10
+    }
+  },
+  {
+    "strategy": "proposed",
+    "context_token_budget": 2048,
+    "history_length_tokens": 25000,
+    "horizon_turns": 10,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.975,
+        "ci95": [
+          0.925,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.03333333333333333,
+        "ci95": [
+          0.0,
+          0.1
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.6555555555555556,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 1559.9,
+        "ci95": [
+          1449.4,
+          1664.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 623.05,
+        "ci95": [
+          558.45,
+          706.85
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 3435.2490306548134,
+        "ci95": [
+          3185.367272761505,
+          3804.3859879282536
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0017448687500000002,
+        "ci95": [
+          0.00157121875,
+          0.0019937437499999997
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "constraint_failure": 2
+    }
+  },
+  {
+    "strategy": "sliding_window",
+    "context_token_budget": 2048,
+    "history_length_tokens": 25000,
+    "horizon_turns": 10,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.5,
+        "ci95": [
+          0.35,
+          0.65
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.5,
+        "ci95": [
+          0.3,
+          0.75
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "selection_failure": {
+        "mean": 0.5,
+        "ci95": [
+          0.35,
+          0.65
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.5,
+        "ci95": [
+          0.35,
+          0.65
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "state_omission_rate": {
+        "mean": 0.05,
+        "ci95": [
+          0.0,
+          0.15
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.45,
+        "ci95": [
+          0.25,
+          0.65
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "mrr": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 1513.125,
+        "ci95": [
+          1403.625,
+          1621.725
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 662.7435897435897,
+        "ci95": [
+          590.0933333333334,
+          742.1898734177215
+        ],
+        "n": 78,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 5368.116632250894,
+        "ci95": [
+          3529.876836481708,
+          7553.937811966898
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0018044615384615386,
+        "ci95": [
+          0.0016362633333333334,
+          0.0019873069620253165
+        ],
+        "n": 78,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 40,
+      "budget_selection_failure": 40,
+      "state_error": 18,
+      "state_omission": 2
+    }
+  },
+  {
+    "strategy": "vector_top_k",
+    "context_token_budget": 2048,
+    "history_length_tokens": 25000,
+    "horizon_turns": 10,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.775,
+        "ci95": [
+          0.65,
+          0.9
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.375
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.85
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 1584.6,
+        "ci95": [
+          1508.375,
+          1658.85
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 652.8227848101266,
+        "ci95": [
+          583.9358974358975,
+          739.1392405063291
+        ],
+        "n": 79,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4602.3853807259,
+        "ci95": [
+          3432.091984872386,
+          6484.28349902606
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.001794727848101266,
+        "ci95": [
+          0.0016511772151898735,
+          0.0019684303797468357
+        ],
+        "n": 79,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 20,
+      "constraint_failure": 14
+    }
+  },
+  {
+    "strategy": "utility_per_token",
+    "context_token_budget": 2048,
+    "history_length_tokens": 25000,
+    "horizon_turns": 10,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.525,
+        "ci95": [
+          0.375,
+          0.675
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.5,
+        "ci95": [
+          0.3,
+          0.7
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.5,
+        "ci95": [
+          0.35,
+          0.65
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.4
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.1,
+        "ci95": [
+          0.0,
+          0.25
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.4,
+        "ci95": [
+          0.2,
+          0.65
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.6555555555555556,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 1544.175,
+        "ci95": [
+          1478.75,
+          1608.35
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 644.8,
+        "ci95": [
+          575.325,
+          718.075
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 5173.069297414622,
+        "ci95": [
+          3778.4169594226114,
+          6918.566397939139
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0017721562499999999,
+        "ci95": [
+          0.0016374375,
+          0.0019155499999999998
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 40,
+      "budget_selection_failure": 20,
+      "state_error": 16,
+      "constraint_failure": 14,
+      "state_omission": 4
+    }
+  },
+  {
+    "strategy": "proposed",
+    "context_token_budget": 2048,
+    "history_length_tokens": 25000,
+    "horizon_turns": 50,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.975,
+        "ci95": [
+          0.925,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.03333333333333333,
+        "ci95": [
+          0.0,
+          0.1
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.6555555555555556,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 1559.9,
+        "ci95": [
+          1450.05,
+          1671.1
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 623.9873417721519,
+        "ci95": [
+          558.325,
+          713.5128205128206
+        ],
+        "n": 79,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4609.685306788015,
+        "ci95": [
+          3352.0455119680264,
+          6555.767447938706
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0017457816455696204,
+        "ci95": [
+          0.001566610759493671,
+          0.0019942249999999996
+        ],
+        "n": 79,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "constraint_failure": 2
+    }
+  },
+  {
+    "strategy": "sliding_window",
+    "context_token_budget": 2048,
+    "history_length_tokens": 25000,
+    "horizon_turns": 50,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.4,
+        "ci95": [
+          0.25,
+          0.55
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2,
+        "ci95": [
+          0.06666666666666667,
+          0.36666666666666664
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.5,
+        "ci95": [
+          0.3,
+          0.75
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "selection_failure": {
+        "mean": 0.7,
+        "ci95": [
+          0.55,
+          0.85
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.7,
+        "ci95": [
+          0.55,
+          0.85
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "state_omission_rate": {
+        "mean": 0.05,
+        "ci95": [
+          0.0,
+          0.15
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.45,
+        "ci95": [
+          0.25,
+          0.65
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "mrr": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.3333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.6
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 1589.125,
+        "ci95": [
+          1494.325,
+          1679.2
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 805.6,
+        "ci95": [
+          618.675,
+          1046.95
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4213.015381271543,
+        "ci95": [
+          3503.1935727907694,
+          5238.060937008413
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.00220180625,
+        "ci95": [
+          0.00174966875,
+          0.00278109375
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 56,
+      "budget_selection_failure": 56,
+      "state_error": 18,
+      "constraint_failure": 8,
+      "state_omission": 2
+    }
+  },
+  {
+    "strategy": "vector_top_k",
+    "context_token_budget": 2048,
+    "history_length_tokens": 25000,
+    "horizon_turns": 50,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.775,
+        "ci95": [
+          0.65,
+          0.9
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.4
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.6555555555555556,
+          0.85
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 1584.6,
+        "ci95": [
+          1510.725,
+          1660.5
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 652.625,
+        "ci95": [
+          582.475,
+          730.75
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 3880.2475223747024,
+        "ci95": [
+          3377.2631322521192,
+          4693.724812052096
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0017935,
+        "ci95": [
+          0.00164654375,
+          0.00198426875
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 20,
+      "constraint_failure": 14
+    }
+  },
+  {
+    "strategy": "utility_per_token",
+    "context_token_budget": 2048,
+    "history_length_tokens": 25000,
+    "horizon_turns": 50,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.525,
+        "ci95": [
+          0.35,
+          0.675
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.5,
+        "ci95": [
+          0.3,
+          0.7
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.5,
+        "ci95": [
+          0.35,
+          0.65
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.375
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.1,
+        "ci95": [
+          0.0,
+          0.25
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.4,
+        "ci95": [
+          0.2,
+          0.6
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.6555555555555556,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 1544.175,
+        "ci95": [
+          1475.9,
+          1609.8
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 644.8,
+        "ci95": [
+          573.95,
+          721.375
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4316.961788635672,
+        "ci95": [
+          3416.1814251616306,
+          5582.549840238789
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0017721562499999999,
+        "ci95": [
+          0.00163856875,
+          0.0019164750000000002
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 40,
+      "budget_selection_failure": 20,
+      "state_error": 16,
+      "constraint_failure": 14,
+      "state_omission": 4
+    }
+  },
+  {
+    "strategy": "proposed",
+    "context_token_budget": 2048,
+    "history_length_tokens": 25000,
+    "horizon_turns": 100,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.975,
+        "ci95": [
+          0.925,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.03333333333333333,
+        "ci95": [
+          0.0,
+          0.1
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.6555555555555556,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 1559.9,
+        "ci95": [
+          1448.375,
+          1669.275
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 623.05,
+        "ci95": [
+          556.575,
+          710.075
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 3423.1911391070753,
+        "ci95": [
+          3190.1425838026626,
+          3776.9986859406345
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0017448687500000002,
+        "ci95": [
+          0.00157160625,
+          0.00200654375
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "constraint_failure": 2
+    }
+  },
+  {
+    "strategy": "sliding_window",
+    "context_token_budget": 2048,
+    "history_length_tokens": 25000,
+    "horizon_turns": 100,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.425,
+        "ci95": [
+          0.275,
+          0.575
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.13333333333333333,
+        "ci95": [
+          0.0,
+          0.26666666666666666
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.5,
+        "ci95": [
+          0.25,
+          0.7
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "selection_failure": {
+        "mean": 0.7,
+        "ci95": [
+          0.55,
+          0.825
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.7,
+        "ci95": [
+          0.55,
+          0.85
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "state_omission_rate": {
+        "mean": 0.05,
+        "ci95": [
+          0.0,
+          0.15
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.45,
+        "ci95": [
+          0.25,
+          0.65
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "mrr": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.4,
+        "ci95": [
+          0.2,
+          0.6333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 1589.875,
+        "ci95": [
+          1490.9,
+          1681.2
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 790.1392405063291,
+        "ci95": [
+          631.3636363636364,
+          985.1518987341772
+        ],
+        "n": 79,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 6281.082664390124,
+        "ci95": [
+          4061.8148446017585,
+          9130.3460967305
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0021104177215189876,
+        "ci95": [
+          0.0017620696202531646,
+          0.00254683125
+        ],
+        "n": 79,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 56,
+      "budget_selection_failure": 56,
+      "state_error": 18,
+      "constraint_failure": 6,
+      "state_omission": 2
+    }
+  },
+  {
+    "strategy": "vector_top_k",
+    "context_token_budget": 2048,
+    "history_length_tokens": 25000,
+    "horizon_turns": 100,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.775,
+        "ci95": [
+          0.625,
+          0.9
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.4
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.6555555555555556,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 1584.6,
+        "ci95": [
+          1504.275,
+          1658.275
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 652.625,
+        "ci95": [
+          587.775,
+          739.45
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 3567.2606230175006,
+        "ci95": [
+          3329.8781277248054,
+          3840.837157442729
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0017935,
+        "ci95": [
+          0.00164586875,
+          0.00197321875
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 20,
+      "constraint_failure": 14
+    }
+  },
+  {
+    "strategy": "utility_per_token",
+    "context_token_budget": 2048,
+    "history_length_tokens": 25000,
+    "horizon_turns": 100,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.525,
+        "ci95": [
+          0.375,
+          0.675
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 0.5,
+        "ci95": [
+          0.3,
+          0.75
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.5,
+        "ci95": [
+          0.325,
+          0.65
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.375
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.1,
+        "ci95": [
+          0.0,
+          0.25
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.4,
+        "ci95": [
+          0.2,
+          0.6
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.6444444444444444,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 1544.175,
+        "ci95": [
+          1476.475,
+          1611.95
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 644.8,
+        "ci95": [
+          575.45,
+          715.25
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 3507.640169600927,
+        "ci95": [
+          3306.0666524375847,
+          3741.536373228155
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0017721562499999999,
+        "ci95": [
+          0.0016364875,
+          0.0019139312499999999
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 40,
+      "budget_selection_failure": 20,
+      "state_error": 16,
+      "constraint_failure": 14,
+      "state_omission": 4
+    }
+  },
+  {
+    "strategy": "proposed",
+    "context_token_budget": 4096,
+    "history_length_tokens": 25000,
+    "horizon_turns": 10,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.975,
+        "ci95": [
+          0.925,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.03333333333333333,
+        "ci95": [
+          0.0,
+          0.1
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2327.4,
+        "ci95": [
+          2035.45,
+          2605.425
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 669.3037974683544,
+        "ci95": [
+          584.1898734177215,
+          775.3896103896104
+        ],
+        "n": 79,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 6919.861055261572,
+        "ci95": [
+          5190.668194931641,
+          8969.276600500598
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0021144034810126585,
+        "ci95": [
+          0.0018658914556962025,
+          0.0024626503246753246
+        ],
+        "n": 79,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "constraint_failure": 2
+    }
+  },
+  {
+    "strategy": "sliding_window",
+    "context_token_budget": 4096,
+    "history_length_tokens": 25000,
+    "horizon_turns": 10,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.975,
+        "ci95": [
+          0.925,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.03333333333333333,
+        "ci95": [
+          0.0,
+          0.1
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "mrr": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2428.3125,
+        "ci95": [
+          2184.775,
+          2686.9125
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 755.9615384615385,
+        "ci95": [
+          650.9367088607595,
+          877.5714285714286
+        ],
+        "n": 78,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 7069.346752127603,
+        "ci95": [
+          4939.686720960162,
+          9937.942344352632
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.002247164102564103,
+        "ci95": [
+          0.00204729082278481,
+          0.002517052302631579
+        ],
+        "n": 78,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "constraint_failure": 2
+    }
+  },
+  {
+    "strategy": "vector_top_k",
+    "context_token_budget": 4096,
+    "history_length_tokens": 25000,
+    "horizon_turns": 10,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.775,
+        "ci95": [
+          0.65,
+          0.9
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.4
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2334.15,
+        "ci95": [
+          2073.95,
+          2612.85
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 676.253164556962,
+        "ci95": [
+          623.506329113924,
+          737.8974358974359
+        ],
+        "n": 79,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 9065.503068778344,
+        "ci95": [
+          6396.202776052814,
+          12543.05609691728
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.002044288924050633,
+        "ci95": [
+          0.0019028559375000001,
+          0.0021929834374999997
+        ],
+        "n": 79,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 20,
+      "constraint_failure": 14
+    }
+  },
+  {
+    "strategy": "utility_per_token",
+    "context_token_budget": 4096,
+    "history_length_tokens": 25000,
+    "horizon_turns": 10,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.775,
+        "ci95": [
+          0.625,
+          0.9
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.4
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2332.6,
+        "ci95": [
+          2049.225,
+          2609.225
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 672.873417721519,
+        "ci95": [
+          601.15,
+          754.873417721519
+        ],
+        "n": 79,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 7605.56339373361,
+        "ci95": [
+          5431.9277307113225,
+          10306.640792680264
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0019939898734177217,
+        "ci95": [
+          0.0018559936708860759,
+          0.0021457272151898733
+        ],
+        "n": 79,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 20,
+      "constraint_failure": 14
+    }
+  },
+  {
+    "strategy": "proposed",
+    "context_token_budget": 4096,
+    "history_length_tokens": 25000,
+    "horizon_turns": 50,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.975,
+        "ci95": [
+          0.925,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.03333333333333333,
+        "ci95": [
+          0.0,
+          0.1
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.6555555555555556,
+          0.85
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2327.4,
+        "ci95": [
+          2039.0,
+          2616.875
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 668.3544303797469,
+        "ci95": [
+          584.75,
+          778.175
+        ],
+        "n": 79,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 8203.688529768988,
+        "ci95": [
+          5538.442846896214,
+          11155.608856899926
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0020619465189873416,
+        "ci95": [
+          0.0018163359375,
+          0.00240919875
+        ],
+        "n": 79,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "constraint_failure": 2
+    }
+  },
+  {
+    "strategy": "sliding_window",
+    "context_token_budget": 4096,
+    "history_length_tokens": 25000,
+    "horizon_turns": 50,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "mrr": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2414.125,
+        "ci95": [
+          2172.125,
+          2679.125
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 712.9,
+        "ci95": [
+          641.5,
+          788.45
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 6705.059913001605,
+        "ci95": [
+          5399.8831176548265,
+          8216.987275527208
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.00214380375,
+        "ci95": [
+          0.0020085800000000003,
+          0.002281695625
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {}
+  },
+  {
+    "strategy": "vector_top_k",
+    "context_token_budget": 4096,
+    "history_length_tokens": 25000,
+    "horizon_turns": 50,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.775,
+        "ci95": [
+          0.65,
+          0.9
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.375
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2334.15,
+        "ci95": [
+          2066.175,
+          2589.7
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 691.475,
+        "ci95": [
+          624.575,
+          769.475
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 8305.427069899451,
+        "ci95": [
+          5885.193364135921,
+          11172.115869350091
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0020564365625,
+        "ci95": [
+          0.001901895625,
+          0.0022291821875
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 20,
+      "constraint_failure": 14
+    }
+  },
+  {
+    "strategy": "utility_per_token",
+    "context_token_budget": 4096,
+    "history_length_tokens": 25000,
+    "horizon_turns": 50,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.775,
+        "ci95": [
+          0.65,
+          0.9
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.4
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2332.6,
+        "ci95": [
+          2045.2,
+          2594.175
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 672.275,
+        "ci95": [
+          599.025,
+          750.3
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 8026.482703654619,
+        "ci95": [
+          5720.863489075418,
+          10940.957433978474
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.002007126875,
+        "ci95": [
+          0.001870299375,
+          0.002142773125
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 20,
+      "constraint_failure": 14
+    }
+  },
+  {
+    "strategy": "proposed",
+    "context_token_budget": 4096,
+    "history_length_tokens": 25000,
+    "horizon_turns": 100,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.975,
+        "ci95": [
+          0.925,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.03333333333333333,
+        "ci95": [
+          0.0,
+          0.1
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.85
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2327.4,
+        "ci95": [
+          2037.025,
+          2613.725
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 666.875,
+        "ci95": [
+          586.375,
+          778.075
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4805.193623479863,
+        "ci95": [
+          3480.0798469681467,
+          6616.962634888478
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0021184578125,
+        "ci95": [
+          0.0018676540625000002,
+          0.002467020625
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "constraint_failure": 2
+    }
+  },
+  {
+    "strategy": "sliding_window",
+    "context_token_budget": 4096,
+    "history_length_tokens": 25000,
+    "horizon_turns": 100,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "mrr": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2414.075,
+        "ci95": [
+          2160.05,
+          2666.65
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 723.225,
+        "ci95": [
+          653.025,
+          794.925
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 3535.2217026425933,
+        "ci95": [
+          3366.8149745324627,
+          3699.9751042771095
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0021687118750000002,
+        "ci95": [
+          0.00204325375,
+          0.002294346875
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {}
+  },
+  {
+    "strategy": "vector_top_k",
+    "context_token_budget": 4096,
+    "history_length_tokens": 25000,
+    "horizon_turns": 100,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.775,
+        "ci95": [
+          0.625,
+          0.9
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.375
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.6444444444444444,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2334.15,
+        "ci95": [
+          2066.25,
+          2596.675
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 691.475,
+        "ci95": [
+          623.375,
+          769.625
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4500.504152021313,
+        "ci95": [
+          3451.00103626537,
+          6135.771914465295
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.00213191,
+        "ci95": [
+          0.00198501625,
+          0.0022888106249999997
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 20,
+      "constraint_failure": 14
+    }
+  },
+  {
+    "strategy": "utility_per_token",
+    "context_token_budget": 4096,
+    "history_length_tokens": 25000,
+    "horizon_turns": 100,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.775,
+        "ci95": [
+          0.65,
+          0.9
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.375
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2332.6,
+        "ci95": [
+          2063.9,
+          2608.475
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 672.1375,
+        "ci95": [
+          600.1,
+          749.8
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4425.218778173439,
+        "ci95": [
+          3380.214009976771,
+          6047.249989766715
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.00200217875,
+        "ci95": [
+          0.001856859375,
+          0.00214685
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 20,
+      "constraint_failure": 14
+    }
+  },
+  {
+    "strategy": "proposed",
+    "context_token_budget": 8192,
+    "history_length_tokens": 25000,
+    "horizon_turns": 10,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.975,
+        "ci95": [
+          0.925,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.03333333333333333,
+        "ci95": [
+          0.0,
+          0.1
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2327.4,
+        "ci95": [
+          2027.525,
+          2611.325
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 668.075,
+        "ci95": [
+          585.1,
+          775.8
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4462.662563523918,
+        "ci95": [
+          3351.6957964013272,
+          6087.167423355277
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.002025861875,
+        "ci95": [
+          0.0017895181249999999,
+          0.002361248125
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "constraint_failure": 2
+    }
+  },
+  {
+    "strategy": "sliding_window",
+    "context_token_budget": 8192,
+    "history_length_tokens": 25000,
+    "horizon_turns": 10,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.975,
+        "ci95": [
+          0.925,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.03333333333333333,
+        "ci95": [
+          0.0,
+          0.1
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "mrr": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2427.75,
+        "ci95": [
+          2177.225,
+          2672.175
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 768.4125,
+        "ci95": [
+          656.725,
+          909.4375
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4364.385564516851,
+        "ci95": [
+          3455.9697285432776,
+          5825.219059835945
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.00222571625,
+        "ci95": [
+          0.001992109375,
+          0.002531594375
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "constraint_failure": 2
+    }
+  },
+  {
+    "strategy": "vector_top_k",
+    "context_token_budget": 8192,
+    "history_length_tokens": 25000,
+    "horizon_turns": 10,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.775,
+        "ci95": [
+          0.65,
+          0.9
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.4
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2334.15,
+        "ci95": [
+          2067.1,
+          2605.4
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 691.475,
+        "ci95": [
+          626.9,
+          764.65
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4290.66538438783,
+        "ci95": [
+          3320.975437600282,
+          5828.280079118849
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.002037545,
+        "ci95": [
+          0.0018868693749999998,
+          0.0022012225
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 20,
+      "constraint_failure": 14
+    }
+  },
+  {
+    "strategy": "utility_per_token",
+    "context_token_budget": 8192,
+    "history_length_tokens": 25000,
+    "horizon_turns": 10,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.775,
+        "ci95": [
+          0.65,
+          0.9
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.4
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2332.6,
+        "ci95": [
+          2062.675,
+          2610.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 672.275,
+        "ci95": [
+          600.65,
+          753.65
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4719.43405003185,
+        "ci95": [
+          3599.4213688194577,
+          6262.92538550988
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.001997643125,
+        "ci95": [
+          0.0018602750000000002,
+          0.0021483025
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 20,
+      "constraint_failure": 14
+    }
+  },
+  {
+    "strategy": "proposed",
+    "context_token_budget": 8192,
+    "history_length_tokens": 25000,
+    "horizon_turns": 50,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.975,
+        "ci95": [
+          0.925,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.03333333333333333,
+        "ci95": [
+          0.0,
+          0.1
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.6555555555555556,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2327.4,
+        "ci95": [
+          2039.7,
+          2617.85
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 666.9875,
+        "ci95": [
+          583.825,
+          773.675
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 3971.1255323476507,
+        "ci95": [
+          3407.225539061619,
+          4677.994287042384
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0020808040625,
+        "ci95": [
+          0.0018432834374999998,
+          0.0024219131250000003
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "constraint_failure": 2
+    }
+  },
+  {
+    "strategy": "sliding_window",
+    "context_token_budget": 8192,
+    "history_length_tokens": 25000,
+    "horizon_turns": 50,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "mrr": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2414.125,
+        "ci95": [
+          2166.375,
+          2670.4
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 712.875,
+        "ci95": [
+          643.025,
+          793.6
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 3589.1380975110224,
+        "ci95": [
+          3401.195920932514,
+          3786.1687557568075
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.0021437746875,
+        "ci95": [
+          0.00201232625,
+          0.0022756678125
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {}
+  },
+  {
+    "strategy": "vector_top_k",
+    "context_token_budget": 8192,
+    "history_length_tokens": 25000,
+    "horizon_turns": 50,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.775,
+        "ci95": [
+          0.65,
+          0.9
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.375
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.85
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2334.15,
+        "ci95": [
+          2073.525,
+          2596.325
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 691.475,
+        "ci95": [
+          625.175,
+          769.2
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 3571.0381375349243,
+        "ci95": [
+          3349.7873573331162,
+          3821.466401049838
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.002098818125,
+        "ci95": [
+          0.0019489324999999997,
+          0.0022610753125000002
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 20,
+      "constraint_failure": 14
+    }
+  },
+  {
+    "strategy": "utility_per_token",
+    "context_token_budget": 8192,
+    "history_length_tokens": 25000,
+    "horizon_turns": 50,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.775,
+        "ci95": [
+          0.65,
+          0.9
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.4
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2332.6,
+        "ci95": [
+          2057.475,
+          2595.35
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 672.275,
+        "ci95": [
+          599.4,
+          745.2
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 3852.606390712026,
+        "ci95": [
+          3394.8193016069126,
+          4423.486807934387
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.00200234,
+        "ci95": [
+          0.0018616799999999999,
+          0.0021556775
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 20,
+      "constraint_failure": 14
+    }
+  },
+  {
+    "strategy": "proposed",
+    "context_token_budget": 8192,
+    "history_length_tokens": 25000,
+    "horizon_turns": 100,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.975,
+        "ci95": [
+          0.925,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.03333333333333333,
+        "ci95": [
+          0.0,
+          0.1
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8388888888888889
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2327.4,
+        "ci95": [
+          2036.4,
+          2600.25
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 666.875,
+        "ci95": [
+          581.1,
+          775.625
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 3731.359728686948,
+        "ci95": [
+          3278.5993694284116,
+          4329.590172501048
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.002024061875,
+        "ci95": [
+          0.001786793125,
+          0.002350929375
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "constraint_failure": 2
+    }
+  },
+  {
+    "strategy": "sliding_window",
+    "context_token_budget": 8192,
+    "history_length_tokens": 25000,
+    "horizon_turns": 100,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "mrr": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2414.075,
+        "ci95": [
+          2156.4,
+          2658.95
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 723.225,
+        "ci95": [
+          656.3,
+          793.625
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 3706.630689051235,
+        "ci95": [
+          3460.3090270677058,
+          3999.708496774838
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.00207433,
+        "ci95": [
+          0.00195200875,
+          0.002195621875
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {}
+  },
+  {
+    "strategy": "vector_top_k",
+    "context_token_budget": 8192,
+    "history_length_tokens": 25000,
+    "horizon_turns": 100,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.775,
+        "ci95": [
+          0.65,
+          0.9
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.375
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.6611111111111111,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2334.15,
+        "ci95": [
+          2070.3,
+          2602.075
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 691.475,
+        "ci95": [
+          626.65,
+          776.875
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 3911.60357702247,
+        "ci95": [
+          3438.102020822407,
+          4493.4878566346015
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.002037545,
+        "ci95": [
+          0.0018813818749999999,
+          0.0021965925
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 20,
+      "constraint_failure": 14
+    }
+  },
+  {
+    "strategy": "utility_per_token",
+    "context_token_budget": 8192,
+    "history_length_tokens": 25000,
+    "horizon_turns": 100,
+    "n_runs": 80,
+    "n_samples": 40,
+    "metrics": {
+      "task_success": {
+        "mean": 0.775,
+        "ci95": [
+          0.625,
+          0.9
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "constraint_violation_rate": {
+        "mean": 0.2333333333333333,
+        "ci95": [
+          0.13333333333333333,
+          0.3333333333333333
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "required_state_accuracy": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "general_retrieval_miss": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "selection_failure": {
+        "mean": 0.25,
+        "ci95": [
+          0.125,
+          0.4
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "budget_selection_failure": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "stale_state_usage_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 30,
+        "n_samples": 15
+      },
+      "temporal_version_correct": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "temporal_context_correct": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "recall_at_k": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "state_omission_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "state_error_rate": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "n_samples": 20
+      },
+      "precision_at_k": {
+        "mean": 0.2,
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "mrr": {
+        "mean": 0.75,
+        "ci95": [
+          0.65,
+          0.8444444444444444
+        ],
+        "n": 60,
+        "n_samples": 30
+      },
+      "answer_normalized_exact_match": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "answer_f1": {
+        "mean": null,
+        "ci95": null,
+        "n": 0,
+        "n_samples": 0
+      },
+      "applicable_protected_recall": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 20,
+        "n_samples": 10
+      },
+      "input_tokens": {
+        "mean": 2332.6,
+        "ci95": [
+          2065.225,
+          2603.125
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "output_tokens": {
+        "mean": 672.5875,
+        "ci95": [
+          604.4,
+          750.0125
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "planning_latency_ms": {
+        "mean": 4001.168339081778,
+        "ci95": [
+          3510.3633005011943,
+          4625.059971843439
+        ],
+        "n": 80,
+        "n_samples": 40
+      },
+      "total_llm_cost": {
+        "mean": 0.001998111875,
+        "ci95": [
+          0.001857256875,
+          0.002146300625
+        ],
+        "n": 80,
+        "n_samples": 40
+      }
+    },
+    "failure_counts": {
+      "selection_failure": 20,
+      "constraint_failure": 14
+    }
+  }
+]

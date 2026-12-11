@@ -1,0 +1,62 @@
+{
+  "readiness": "PASS",
+  "model": "gemini-3.1-flash-lite",
+  "freeze_version": "1.0.7",
+  "safety_margin": 32,
+  "max_positive_delta": 1,
+  "cost_incomplete_runs": 0,
+  "budgets": {
+    "4096": {
+      "expected_runs": 32,
+      "completed_runs": 32,
+      "llm_executed_runs": 32,
+      "without_llm_runs": 0,
+      "per_strategy_llm_executions": {
+        "proposed": 8,
+        "sliding_window": 8,
+        "vector_top_k": 8,
+        "utility_per_token": 8
+      },
+      "total_api_attempts_in_completed_runs": 67,
+      "actual_prompt_calls_observed": 67,
+      "unverified_prompt_runs": 0,
+      "actual_budget_overflow_runs": 0,
+      "counted_budget_overflow_runs": 0,
+      "cost_incomplete_runs": 0,
+      "max_positive_delta": 1,
+      "max_counted_prompt_tokens": 3543,
+      "max_actual_prompt_tokens": 3544,
+      "pipeline_status_counts": {
+        "ok": 32
+      },
+      "embedding_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+    },
+    "8192": {
+      "expected_runs": 32,
+      "completed_runs": 32,
+      "llm_executed_runs": 32,
+      "without_llm_runs": 0,
+      "per_strategy_llm_executions": {
+        "proposed": 8,
+        "sliding_window": 8,
+        "vector_top_k": 8,
+        "utility_per_token": 8
+      },
+      "total_api_attempts_in_completed_runs": 67,
+      "actual_prompt_calls_observed": 67,
+      "unverified_prompt_runs": 0,
+      "actual_budget_overflow_runs": 0,
+      "counted_budget_overflow_runs": 0,
+      "cost_incomplete_runs": 0,
+      "max_positive_delta": 1,
+      "max_counted_prompt_tokens": 3543,
+      "max_actual_prompt_tokens": 3544,
+      "pipeline_status_counts": {
+        "ok": 32
+      },
+      "embedding_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+    }
+  },
+  "issues": [],
+  "warnings": []
+}

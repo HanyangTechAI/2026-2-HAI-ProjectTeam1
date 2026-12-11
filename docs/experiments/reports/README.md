@@ -14,6 +14,11 @@
 
 - [1K·2K Token Budget Preflight](token-budget-preflight-2026-11-08.md) — safety margin 0·32 조건의 128회 실행을 정리한다.
 
+## Freeze 1.0.7 첨부 수정 후 결과 · 2026-12-11
+
+- [Main 분석](main-final-analysis-v107-2026-12-11.md) — 12셀 3,840회와 동일 과제의 v1.0.6 결과 비교.
+- [Gemini Ablation 분석](topic-ablation-llm-v107-2026-12-11.md) — 제거 조건 신규 640회와 Main Full 160회 비교.
+
 ## Main 재실행 결과 · 2026-11-20
 
 - [전체 Main 분석](main-final-analysis-2026-11-20.md) — Freeze 1.0.6, `topic_balanced_v3`, 12셀·3,840회.

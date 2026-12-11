@@ -1,6 +1,6 @@
 # Architecture / Parameter Freeze v1.0.7
 
-- 상태: **PENDING VALIDATION** (v1.0.7 patch 후보; live gate와 새 Main 재실행 검토 대기)
+- 상태: **실행 검증 완료** (2026-12-11, Gemini 4K/8K 사전 점검·Main·Ablation)
 - 기준일: 2026-11-23 (Asia/Seoul)
 - 적용 범위: V1 synthetic benchmark의 생성, 실행, 평가
 - 기계 판독 기준: 표준 `experiments/configs/*.json`의 `freeze.version = "1.0.7"`
@@ -132,7 +132,7 @@ LLM 모델·프롬프트·메모리 선택 알고리즘은 유지한다. 주제�
 실제 LLM의 ablation 성공률을 정하지 않는다. 새 입력을 실제 Gemini counter로
 재생성하고 live smoke와 본실험을 다시 수행해야 결과 차이를 판단할 수 있다.
 
-## Patch note - v1.0.7 (validation pending)
+## Patch note - v1.0.7
 
 2026-11-23, LLM Planner가 `request_approval` 또는 `send_email`의 첨부 인자를 비운 경우
 보이는 Context에서 허용된 파일을 찾아 보완하는 동작을 새 patch freeze로 분리한다.
@@ -146,8 +146,7 @@ Tool 인자와 Action-Level TSR 및 Constraint Violation 측정에 영향을 줄
   현재 Runner는 1.0.6 config를 받지 않는다. 과거 Main 결과 재현에는 당시 code commit을 사용한다.
 - Runner는 Planner system instruction·action schema 외에 첨부 보완 regex, helper 및
   LLM Planner 호출 지점의 정규화된 SHA-256도 검증·기록한다.
-- 이 candidate는 전체 unittest, Gemini 4K/8K live gate, 별도 경로의 새 Main 실행 및 결과
-  검토가 끝나기 전까지 승인된 Freeze가 아니다.
+- 전체 unittest, Gemini 4K/8K 사전 점검 및 별도 경로의 Main·Ablation 재실행을 완료했다. [검증 결과](#v107-validation-status--2026-12-11)
 
 ## 1. Frozen architecture
 
@@ -465,11 +464,12 @@ Freeze 항목 변경 절차는 다음과 같다.
 버그 수정이 결과를 바꿀 수 있으면 parameter 값이 같아도 새 patch freeze로 취급한다.
 로깅·문서·성능 최적화처럼 결과 의미를 바꾸지 않는 수정만 V1.0 안에서 허용한다.
 
-### v1.0.7 validation status — 2026-11-23
+### v1.0.7 validation status — 2026-12-11
 
-- `python -m unittest discover -s tests -v`: **PASS**, 513 tests; 1 live Gemini test skipped and 1 expected failure.
-- Gemini 4K/8K live gate: **HOLD**. The environment has no `GEMINI_API_KEY` and the verified `benchmark/generated/main_topic_balanced_v3.zip` input archive is absent. The v1.0.7 gate entry point is `tests/manual/smoke_4k8k.py` and writes to a new `_v107` output directory.
-- A new v1.0.7 Main run has not been performed. The published 2026-11-20 Main results remain Freeze 1.0.6 and must not be attributed to the patch candidate.
+- `python -m unittest discover -s tests -v`에서 521개를 실행했다. 519개 통과, live Gemini 테스트 1개 건너뛰기, 예상 실패 1개다.
+- Gemini 4K/8K 사전 점검 **PASS**. 총 64회에서 실제 프롬프트 예산 초과와 미검증 요청은 0건이었다. [검증 집계](results/main_20261211_v107/smoke_gate_report.json)
+- Main **3,840회**를 모두 완료했고 동일 과제의 v1.0.6 결과와 비교했다. 첨부 누락으로 실패했던 과제는 2K 이상에서 18/18 성공했다. [Main 분석](experiments/reports/main-final-analysis-v107-2026-12-11.md)
+- Ablation **800회**는 제거 조건의 신규 640회와 동일 입력·설정의 Main Full 160회를 합친 것이다. 이전에 첨부가 누락됐던 16회가 모두 성공했다. [Ablation 분석](experiments/reports/topic-ablation-llm-v107-2026-12-11.md)
 
 ## 8. Opt-in execution extension snapshot — Run-scoped Side-Effect Idempotency
 

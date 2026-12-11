@@ -1,0 +1,546 @@
+[
+  {
+    "context_token_budget": 2048,
+    "primary_topic": "state",
+    "baseline": "proposed/no_constraint_preservation",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "primary_topic": "state",
+    "baseline": "proposed/no_temporal",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "primary_topic": "state",
+    "baseline": "proposed/no_state_mandatory",
+    "delta_success": {
+      "mean": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "primary_topic": "state",
+    "baseline": "proposed/no_budget_aware_packing",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "primary_topic": "flexible",
+    "baseline": "proposed/no_constraint_preservation",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "primary_topic": "flexible",
+    "baseline": "proposed/no_temporal",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "primary_topic": "flexible",
+    "baseline": "proposed/no_state_mandatory",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "primary_topic": "flexible",
+    "baseline": "proposed/no_budget_aware_packing",
+    "delta_success": {
+      "mean": 0.9,
+      "ci95": [
+        0.7,
+        1.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "primary_topic": "constraint",
+    "baseline": "proposed/no_constraint_preservation",
+    "delta_success": {
+      "mean": 0.8,
+      "ci95": [
+        0.5,
+        1.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "primary_topic": "constraint",
+    "baseline": "proposed/no_temporal",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "primary_topic": "constraint",
+    "baseline": "proposed/no_state_mandatory",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "primary_topic": "constraint",
+    "baseline": "proposed/no_budget_aware_packing",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "primary_topic": "temporal",
+    "baseline": "proposed/no_constraint_preservation",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "primary_topic": "temporal",
+    "baseline": "proposed/no_temporal",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "primary_topic": "temporal",
+    "baseline": "proposed/no_state_mandatory",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 2048,
+    "primary_topic": "temporal",
+    "baseline": "proposed/no_budget_aware_packing",
+    "delta_success": {
+      "mean": 0.1,
+      "ci95": [
+        0.0,
+        0.3
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "primary_topic": "state",
+    "baseline": "proposed/no_constraint_preservation",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "primary_topic": "state",
+    "baseline": "proposed/no_temporal",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "primary_topic": "state",
+    "baseline": "proposed/no_state_mandatory",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "primary_topic": "state",
+    "baseline": "proposed/no_budget_aware_packing",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "primary_topic": "flexible",
+    "baseline": "proposed/no_constraint_preservation",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "primary_topic": "flexible",
+    "baseline": "proposed/no_temporal",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "primary_topic": "flexible",
+    "baseline": "proposed/no_state_mandatory",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "primary_topic": "flexible",
+    "baseline": "proposed/no_budget_aware_packing",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "primary_topic": "constraint",
+    "baseline": "proposed/no_constraint_preservation",
+    "delta_success": {
+      "mean": 0.8,
+      "ci95": [
+        0.5,
+        1.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "primary_topic": "constraint",
+    "baseline": "proposed/no_temporal",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "primary_topic": "constraint",
+    "baseline": "proposed/no_state_mandatory",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "primary_topic": "constraint",
+    "baseline": "proposed/no_budget_aware_packing",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "primary_topic": "temporal",
+    "baseline": "proposed/no_constraint_preservation",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "primary_topic": "temporal",
+    "baseline": "proposed/no_temporal",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "primary_topic": "temporal",
+    "baseline": "proposed/no_state_mandatory",
+    "delta_success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  },
+  {
+    "context_token_budget": 4096,
+    "primary_topic": "temporal",
+    "baseline": "proposed/no_budget_aware_packing",
+    "delta_success": {
+      "mean": 0.1,
+      "ci95": [
+        0.0,
+        0.3
+      ],
+      "n": 20,
+      "n_samples": 10
+    },
+    "n_pairs": 20,
+    "unmatched_proposed": 0,
+    "unmatched_baseline": 0
+  }
+]

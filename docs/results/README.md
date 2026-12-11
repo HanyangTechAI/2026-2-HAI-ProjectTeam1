@@ -6,6 +6,8 @@
 
 - [전체 실험 matplotlib 시각화 · 2026-11-15](all_visualizations_20261115/README.md) — 31개 보고서의 실험을 SVG 54개와 수치 CSV로 정리했다. [미리보기 갤러리](all_visualizations_20261115/index.html) · [전체 ZIP](all_visualizations_20261115/all_experiment_svg_20261115.zip).
 
+- [Freeze 1.0.7 Main · 2026-12-11](main_20261211_v107/comparison.json) — 3,840회 집계, 버전별 동일 과제 비교, 예산 검증. [보고서](../experiments/reports/main-final-analysis-v107-2026-12-11.md)
+- [Freeze 1.0.7 Ablation · 2026-12-11](topic_ablation_llm_v107_20261211/comparison.json) — 제거 조건 640회와 Full 160회 집계. [보고서](../experiments/reports/topic-ablation-llm-v107-2026-12-11.md)
 - [Main 12셀 재실행 결과 아카이브 · 2026-11-20](main_20261120/README.md)
 - [Main 12셀 결과 아카이브 · 2026-11-09](main_20261109/README.md)
 - [2K/H100 Ablation 집계 · 2026-11-11](ablation_2k_h100_20261111/)

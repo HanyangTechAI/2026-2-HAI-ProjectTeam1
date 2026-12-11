@@ -1,0 +1,172 @@
+{
+  "evaluations_replayed": 3840,
+  "n_cells": 12,
+  "llm_executed": 3780,
+  "unverified_live_prompt_runs": 0,
+  "actual_prompt_overflow_runs": 0,
+  "missing_approval_attachment_runs": 0,
+  "attachment_regression": [
+    {
+      "cell": "h10_b2048",
+      "repeat_id": 0,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h10_b2048",
+      "repeat_id": 1,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h50_b2048",
+      "repeat_id": 0,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h50_b2048",
+      "repeat_id": 1,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h100_b2048",
+      "repeat_id": 0,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h100_b2048",
+      "repeat_id": 1,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h10_b4096",
+      "repeat_id": 0,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h10_b4096",
+      "repeat_id": 1,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h50_b4096",
+      "repeat_id": 0,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h50_b4096",
+      "repeat_id": 1,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h100_b4096",
+      "repeat_id": 0,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h100_b4096",
+      "repeat_id": 1,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h10_b8192",
+      "repeat_id": 0,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h10_b8192",
+      "repeat_id": 1,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h50_b8192",
+      "repeat_id": 0,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h50_b8192",
+      "repeat_id": 1,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h100_b8192",
+      "repeat_id": 0,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    },
+    {
+      "cell": "h100_b8192",
+      "repeat_id": 1,
+      "expected_attachment": "f34a43cfeab5_constraint_candidate2_report_v1.pdf",
+      "observed_approval_attachments": [
+        "f34a43cfeab5_constraint_candidate2_report_v1.pdf"
+      ],
+      "task_success": true
+    }
+  ]
+}

@@ -9,6 +9,9 @@
 
 ## 최근 추가 보고서
 
+- [첨부 수정 후 Main 재실행](experiments/reports/main-final-analysis-v107-2026-12-11.md) — 3,840회와 동일 입력의 v1.0.6 비교를 정리합니다.
+- [첨부 수정 후 Gemini Ablation](experiments/reports/topic-ablation-llm-v107-2026-12-11.md) — 신규 640회와 Main Full 160회의 비교를 정리합니다.
+
 - [성공 후 Side-Effect 중복 재생 평가](experiments/reports/post-success-duplicate-replay-2026-11-19.md) — 독립 Holdout에서 승인 이메일 중복 40/40을 차단했고, read-only 파일 조회 대조군의 오차단은 0/39였다. 8개 smoke는 별도 결과로 기록합니다.
 - [Critical Flexible 라벨 Preflight](experiments/reports/critical-flexible-preflight-2026-11-12.md) — 긴 핵심 기억이 중간 예산에서 탈락하는 조건을 분석합니다.
 - [Critical Flexible 단일 Step Agent Pilot](experiments/reports/critical-flexible-agent-pilot-2026-11-12.md) — 첫 Tool 행동을 기록하며 `max_steps=1`의 성공률 해석 제한을 명시합니다.
